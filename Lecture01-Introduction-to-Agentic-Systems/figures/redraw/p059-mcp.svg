@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 620" width="1200" height="620" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Helvetica Neue',Arial,sans-serif">
+  <defs>
+    <marker id="biArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#9ca3af"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <text x="600" y="44" text-anchor="middle" font-size="24" font-weight="bold" fill="#111827">MCP 连接 AI 应用与数据源、工具</text>
+
+  <!-- ===== 左侧：AI 应用 ===== -->
+  <rect x="20" y="86" width="290" height="92" rx="12" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="165" y="114" text-anchor="middle" dominant-baseline="middle" font-size="17" font-weight="bold" fill="#111827">Chat interface</text>
+  <text x="165" y="140" text-anchor="middle" dominant-baseline="middle" font-size="14" fill="#1f2937">Claude Desktop, LibreChat</text>
+  <text x="165" y="165" text-anchor="middle" dominant-baseline="middle" font-size="13" fill="#4b5563">聊天界面</text>
+
+  <rect x="20" y="232" width="290" height="92" rx="12" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="165" y="260" text-anchor="middle" dominant-baseline="middle" font-size="17" font-weight="bold" fill="#111827">IDEs and code editors</text>
+  <text x="165" y="286" text-anchor="middle" dominant-baseline="middle" font-size="14" fill="#1f2937">Claude Code, Goose</text>
+  <text x="165" y="311" text-anchor="middle" dominant-baseline="middle" font-size="13" fill="#4b5563">集成开发环境与代码编辑器</text>
+
+  <rect x="20" y="378" width="290" height="92" rx="12" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="165" y="406" text-anchor="middle" dominant-baseline="middle" font-size="17" font-weight="bold" fill="#111827">Other AI applications</text>
+  <text x="165" y="432" text-anchor="middle" dominant-baseline="middle" font-size="14" fill="#1f2937">5ire, Superinterface</text>
+  <text x="165" y="457" text-anchor="middle" dominant-baseline="middle" font-size="13" fill="#4b5563">其他 AI 应用</text>
+  <text x="165" y="530" text-anchor="middle" font-size="16" font-weight="bold" fill="#4b5563">AI 应用</text>
+
+  <!-- ===== 右侧：数据源与工具 ===== -->
+  <rect x="890" y="86" width="290" height="92" rx="12" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="1035" y="114" text-anchor="middle" dominant-baseline="middle" font-size="17" font-weight="bold" fill="#111827">Data and file systems</text>
+  <text x="1035" y="140" text-anchor="middle" dominant-baseline="middle" font-size="14" fill="#1f2937">PostgreSQL, SQLite, GDrive</text>
+  <text x="1035" y="165" text-anchor="middle" dominant-baseline="middle" font-size="13" fill="#4b5563">数据与文件系统</text>
+
+  <rect x="890" y="232" width="290" height="92" rx="12" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="1035" y="260" text-anchor="middle" dominant-baseline="middle" font-size="17" font-weight="bold" fill="#111827">Development tools</text>
+  <text x="1035" y="286" text-anchor="middle" dominant-baseline="middle" font-size="14" fill="#1f2937">Git, Sentry, etc.</text>
+  <text x="1035" y="311" text-anchor="middle" dominant-baseline="middle" font-size="13" fill="#4b5563">开发工具</text>
+
+  <rect x="890" y="378" width="290" height="92" rx="12" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="1035" y="406" text-anchor="middle" dominant-baseline="middle" font-size="17" font-weight="bold" fill="#111827">Productivity tools</text>
+  <text x="1035" y="432" text-anchor="middle" dominant-baseline="middle" font-size="14" fill="#1f2937">Slack, Google Maps, etc.</text>
+  <text x="1035" y="457" text-anchor="middle" dominant-baseline="middle" font-size="13" fill="#4b5563">生产力工具</text>
+  <text x="1035" y="530" text-anchor="middle" font-size="16" font-weight="bold" fill="#4b5563">数据源与工具</text>
+
+  <!-- ===== 中间：MCP 标准协议 ===== -->
+  <rect x="455" y="160" width="290" height="250" rx="16" fill="#dbeafe" stroke="#3b82f6" stroke-width="2"/>
+  <text x="600" y="265" text-anchor="middle" dominant-baseline="middle" font-size="26" font-weight="bold" fill="#111827">MCP</text>
+  <text x="600" y="310" text-anchor="middle" dominant-baseline="middle" font-size="17" fill="#1f2937">标准化协议</text>
+  <text x="600" y="340" text-anchor="middle" dominant-baseline="middle" font-size="13" fill="#4b5563">Standardized protocol</text>
+
+  <!-- ===== 左侧双向箭头（弯折） ===== -->
+  <!-- 上 -->
+  <path d="M312 132 H362 Q385 132 385 155 V200 Q385 220 410 220 H452" fill="none" stroke="#9ca3af" stroke-width="2" marker-start="url(#biArrow)" marker-end="url(#biArrow)"/>
+  <!-- 中 -->
+  <line x1="312" y1="278" x2="452" y2="278" stroke="#9ca3af" stroke-width="2" marker-start="url(#biArrow)" marker-end="url(#biArrow)"/>
+  <!-- 下 -->
+  <path d="M312 424 H362 Q385 424 385 401 V356 Q385 336 410 336 H452" fill="none" stroke="#9ca3af" stroke-width="2" marker-start="url(#biArrow)" marker-end="url(#biArrow)"/>
+
+  <!-- ===== 右侧双向箭头（弯折） ===== -->
+  <path d="M888 132 H838 Q815 132 815 155 V200 Q815 220 790 220 H748" fill="none" stroke="#9ca3af" stroke-width="2" marker-start="url(#biArrow)" marker-end="url(#biArrow)"/>
+  <line x1="888" y1="278" x2="748" y2="278" stroke="#9ca3af" stroke-width="2" marker-start="url(#biArrow)" marker-end="url(#biArrow)"/>
+  <path d="M888 424 H838 Q815 424 815 401 V356 Q815 336 790 336 H748" fill="none" stroke="#9ca3af" stroke-width="2" marker-start="url(#biArrow)" marker-end="url(#biArrow)"/>
+
+  <!-- 双向数据流标注 -->
+  <text x="385" y="502" text-anchor="middle" font-size="13" fill="#4b5563">双向数据流</text>
+  <text x="815" y="502" text-anchor="middle" font-size="13" fill="#4b5563">双向数据流</text>
+</svg>

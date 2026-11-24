@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 620" width="1200" height="620" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Helvetica Neue',Arial,sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4b5563"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <!-- 顶部说明 -->
+  <text x="600" y="38" text-anchor="middle" font-size="18" fill="#111827">上下文窗口装不下所有事件流；</text>
+  <text x="600" y="66" text-anchor="middle" font-size="18" fill="#111827">即便装得下，也很难注意到相关事件，或对它们做归纳。</text>
+
+  <!-- Generative Agent Memory 虚线框 -->
+  <rect x="190" y="232" width="720" height="126" rx="8" fill="none" stroke="#9ca3af" stroke-width="1.5" stroke-dasharray="7 5"/>
+  <text x="550" y="226" text-anchor="middle" font-size="14" font-weight="bold" fill="#4b5563">Generative Agent Memory</text>
+
+  <!-- 主链方块 -->
+  <!-- Perceive -->
+  <rect x="25" y="260" width="150" height="62" rx="12" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="100" y="291" text-anchor="middle" dominant-baseline="middle" font-size="16" font-style="italic" fill="#1f2937">Perceive</text>
+
+  <!-- Memory Stream（双框） -->
+  <rect x="216" y="256" width="226" height="70" rx="6" fill="#dcfce7" stroke="#6b7280" stroke-width="2"/>
+  <rect x="208" y="264" width="226" height="70" rx="6" fill="#dcfce7" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="321" y="299" text-anchor="middle" dominant-baseline="middle" font-size="17" font-weight="bold" fill="#111827">Memory Stream</text>
+
+  <!-- Retrieve -->
+  <rect x="475" y="260" width="150" height="62" rx="12" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="550" y="291" text-anchor="middle" dominant-baseline="middle" font-size="16" font-style="italic" fill="#1f2937">Retrieve</text>
+
+  <!-- Retrieved Memories（双框） -->
+  <rect x="664" y="256" width="230" height="70" rx="6" fill="#ede9fe" stroke="#6b7280" stroke-width="2"/>
+  <rect x="656" y="264" width="230" height="70" rx="6" fill="#ede9fe" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="771" y="299" text-anchor="middle" dominant-baseline="middle" font-size="17" font-weight="bold" fill="#111827">Retrieved Memories</text>
+
+  <!-- Act -->
+  <rect x="935" y="260" width="150" height="62" rx="12" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="1010" y="291" text-anchor="middle" dominant-baseline="middle" font-size="16" font-style="italic" fill="#1f2937">Act</text>
+
+  <!-- 主链箭头 -->
+  <line x1="177" y1="291" x2="204" y2="291" stroke="#4b5563" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="436" y1="291" x2="471" y2="291" stroke="#4b5563" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="627" y1="291" x2="652" y2="291" stroke="#4b5563" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="888" y1="291" x2="931" y2="291" stroke="#4b5563" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Plan 回路（上方） -->
+  <rect x="510" y="116" width="150" height="56" rx="12" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="585" y="144" text-anchor="middle" dominant-baseline="middle" font-size="16" font-style="italic" fill="#1f2937">Plan</text>
+  <!-- Retrieved Memories -> Plan -->
+  <path d="M771 256 C771 170 720 144 664 144" fill="none" stroke="#4b5563" stroke-width="2" marker-end="url(#arrow)"/>
+  <!-- Plan -> Memory Stream -->
+  <path d="M510 144 C430 144 321 172 321 252" fill="none" stroke="#4b5563" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Reflect 回路（下方） -->
+  <rect x="510" y="466" width="150" height="56" rx="12" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+  <text x="585" y="494" text-anchor="middle" dominant-baseline="middle" font-size="16" font-style="italic" fill="#1f2937">Reflect</text>
+  <!-- Retrieved Memories -> Reflect -->
+  <path d="M771 334 C771 420 720 494 664 494" fill="none" stroke="#4b5563" stroke-width="2" marker-end="url(#arrow)"/>
+  <!-- Reflect -> Memory Stream -->
+  <path d="M510 494 C430 494 321 466 321 340" fill="none" stroke="#4b5563" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- 出处 -->
+  <text x="1170" y="570" text-anchor="end" font-size="16" fill="#1f2937">Generative Agents (Park et al., 2025)</text>
+</svg>

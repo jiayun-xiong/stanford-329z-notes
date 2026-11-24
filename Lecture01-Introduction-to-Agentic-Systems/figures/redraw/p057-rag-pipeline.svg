@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 640" width="1200" height="640" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Helvetica Neue',Arial,sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#6b7280"/>
+    </marker>
+    <marker id="tealArrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2f9e8f"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <!-- ===== 上半：问答示例流程 ===== -->
+  <text x="600" y="46" text-anchor="middle" font-size="22" font-weight="bold" fill="#111827">RAG 把 LLM 实时连接到外部知识源</text>
+
+  <!-- 问题 -->
+  <rect x="20" y="120" width="200" height="84" rx="30" fill="#6b8f3a" stroke="#4e6b29" stroke-width="2"/>
+  <text x="120" y="150" text-anchor="middle" dominant-baseline="middle" font-size="14" font-weight="bold" fill="#ffffff">什么能保护消化系统</text>
+  <text x="120" y="173" text-anchor="middle" dominant-baseline="middle" font-size="14" font-weight="bold" fill="#ffffff">免受感染？</text>
+
+  <!-- Retriever -->
+  <rect x="260" y="132" width="130" height="60" rx="10" fill="#1e3a8a" stroke="#172554" stroke-width="2"/>
+  <text x="325" y="162" text-anchor="middle" dominant-baseline="middle" font-size="18" font-weight="bold" fill="#ffffff">Retriever</text>
+
+  <!-- Text Collection（圆柱） -->
+  <ellipse cx="325" cy="228" rx="70" ry="15" fill="#dbeafe" stroke="#3b82f6" stroke-width="2"/>
+  <path d="M255 228 V262 A70 15 0 0 0 395 262 V228" fill="#dbeafe" stroke="#3b82f6" stroke-width="2"/>
+  <text x="325" y="256" text-anchor="middle" dominant-baseline="middle" font-size="14" font-weight="bold" fill="#1e3a8a">Text Collection</text>
+  <!-- 检索放大镜 -->
+  <circle cx="345" cy="218" r="13" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+  <line x1="355" y1="228" x2="365" y2="238" stroke="#1f2937" stroke-width="2.5"/>
+  <!-- Retriever 与文本库双向箭头 -->
+  <line x1="306" y1="196" x2="306" y2="212" stroke="#6b7280" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="344" y1="212" x2="344" y2="196" stroke="#6b7280" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- 检索到的段落（文档） -->
+  <path d="M460 106 H700 V220 H460 Z" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+  <path d="M700 106 L716 122 V220 H700 Z" fill="#bfdbfe" stroke="#2563eb" stroke-width="2"/>
+  <path d="M700 106 V122 H716" fill="none" stroke="#2563eb" stroke-width="2"/>
+  <text x="580" y="132" text-anchor="middle" dominant-baseline="middle" font-size="13" font-weight="bold" fill="#1e3a8a">检索到的段落</text>
+  <text x="580" y="156" text-anchor="middle" dominant-baseline="middle" font-size="13" fill="#1f2937">在胃里，胃酸和蛋白酶是</text>
+  <text x="580" y="177" text-anchor="middle" dominant-baseline="middle" font-size="13" fill="#1f2937">抵御摄入病原体的强效</text>
+  <text x="580" y="198" text-anchor="middle" dominant-baseline="middle" font-size="13" fill="#1f2937">化学防御。[1] Wikipedia</text>
+
+  <!-- Reader -->
+  <rect x="760" y="132" width="120" height="60" rx="10" fill="#1e3a8a" stroke="#172554" stroke-width="2"/>
+  <text x="820" y="162" text-anchor="middle" dominant-baseline="middle" font-size="18" font-weight="bold" fill="#ffffff">Reader</text>
+
+  <!-- 答案 -->
+  <rect x="920" y="120" width="200" height="84" rx="30" fill="#6b8f3a" stroke="#4e6b29" stroke-width="2"/>
+  <text x="1020" y="150" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="bold" fill="#ffffff">胃酸和蛋白酶</text>
+  <text x="1020" y="175" text-anchor="middle" dominant-baseline="middle" font-size="15" font-weight="bold" fill="#ffffff">[1]</text>
+
+  <!-- 上方流程箭头 -->
+  <line x1="222" y1="162" x2="256" y2="162" stroke="#6b7280" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="392" y1="162" x2="456" y2="162" stroke="#6b7280" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="718" y1="162" x2="756" y2="162" stroke="#6b7280" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <line x1="882" y1="162" x2="916" y2="162" stroke="#6b7280" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- ===== 下方：三大步 ===== -->
+  <line x1="18" y1="300" x2="1182" y2="300" stroke="#e5e7eb" stroke-width="2"/>
+  <line x1="400" y1="310" x2="400" y2="620" stroke="#e5e7eb" stroke-width="1.5"/>
+  <line x1="800" y1="310" x2="800" y2="620" stroke="#e5e7eb" stroke-width="1.5"/>
+
+  <!-- 列1 RETRIEVE：放大镜图标 -->
+  <circle cx="200" cy="380" r="42" fill="#86c9b0" stroke="#2f9e8f" stroke-width="2"/>
+  <circle cx="193" cy="373" r="16" fill="none" stroke="#1f2937" stroke-width="4"/>
+  <line x1="205" y1="385" x2="221" y2="401" stroke="#1f2937" stroke-width="5" stroke-linecap="round"/>
+  <text x="200" y="462" text-anchor="middle" dominant-baseline="middle" font-size="19" font-weight="bold" fill="#111827">1. RETRIEVE</text>
+  <text x="200" y="510" text-anchor="middle" dominant-baseline="middle" font-size="15" fill="#1f2937">在文档中搜索</text>
+  <text x="200" y="536" text-anchor="middle" dominant-baseline="middle" font-size="15" fill="#1f2937">相关信息</text>
+
+  <!-- 列2 AUGMENT：数据库图标 -->
+  <circle cx="600" cy="380" r="42" fill="#86c9b0" stroke="#2f9e8f" stroke-width="2"/>
+  <ellipse cx="600" cy="362" rx="17" ry="6" fill="#1f2937"/>
+  <path d="M583 362 V392 A17 6 0 0 0 617 392 V362" fill="none" stroke="#1f2937" stroke-width="3"/>
+  <path d="M583 374 A17 6 0 0 0 617 374" fill="none" stroke="#1f2937" stroke-width="2.5"/>
+  <text x="600" y="462" text-anchor="middle" dominant-baseline="middle" font-size="19" font-weight="bold" fill="#111827">2. AUGMENT</text>
+  <text x="600" y="510" text-anchor="middle" dominant-baseline="middle" font-size="15" fill="#1f2937">把检索到的上下文</text>
+  <text x="600" y="536" text-anchor="middle" dominant-baseline="middle" font-size="15" fill="#1f2937">加进用户问题</text>
+
+  <!-- 列3 GENERATE：大脑图标 -->
+  <circle cx="1000" cy="380" r="42" fill="#86c9b0" stroke="#2f9e8f" stroke-width="2"/>
+  <path d="M1000 357 C990 350 977 356 978 368 C968 372 970 386 980 388 C981 398 994 402 1000 395 C1006 402 1019 398 1020 388 C1030 386 1032 372 1022 368 C1023 356 1010 350 1000 357 Z" fill="#1f2937"/>
+  <path d="M1000 357 V395" fill="none" stroke="#86c9b0" stroke-width="2"/>
+  <text x="1000" y="462" text-anchor="middle" dominant-baseline="middle" font-size="19" font-weight="bold" fill="#111827">3. GENERATE</text>
+  <text x="1000" y="510" text-anchor="middle" dominant-baseline="middle" font-size="15" fill="#1f2937">LLM 依据检索到的事实</text>
+  <text x="1000" y="536" text-anchor="middle" dominant-baseline="middle" font-size="15" fill="#1f2937">生成答案</text>
+
+  <!-- 列间大箭头 -->
+  <path d="M310 370 H378 M360 352 L380 370 L360 388" fill="none" stroke="#2f9e8f" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M710 370 H778 M760 352 L780 370 L760 388" fill="none" stroke="#2f9e8f" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 660" width="1200" height="660" font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Helvetica Neue',Arial,sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#1f2937"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <text x="600" y="40" text-anchor="middle" font-size="24" font-weight="bold" fill="#111827">Agent 的五个部件与环境回路</text>
+
+  <!-- Planning & Reasoning -->
+  <rect x="30" y="88" width="385" height="70" rx="14" fill="#dbeafe" stroke="#3b82f6" stroke-width="2"/>
+  <text x="222" y="123" text-anchor="middle" dominant-baseline="middle" font-size="18" font-weight="bold" fill="#1f2937">Planning &amp; Reasoning（规划与推理）</text>
+  <!-- Memory -->
+  <rect x="425" y="88" width="385" height="70" rx="14" fill="#dcfce7" stroke="#22c55e" stroke-width="2"/>
+  <text x="617" y="123" text-anchor="middle" dominant-baseline="middle" font-size="18" font-weight="bold" fill="#1f2937">Memory（记忆）</text>
+
+  <!-- LLM Core -->
+  <rect x="30" y="198" width="780" height="78" rx="14" fill="#ffedd5" stroke="#f97316" stroke-width="2"/>
+  <text x="420" y="237" text-anchor="middle" dominant-baseline="middle" font-size="20" font-weight="bold" fill="#111827">LLM Core（模型核心）</text>
+
+  <!-- Tools -->
+  <rect x="30" y="320" width="780" height="86" rx="14" fill="#dbeafe" stroke="#3b82f6" stroke-width="2"/>
+  <text x="420" y="347" text-anchor="middle" dominant-baseline="middle" font-size="18" font-weight="bold" fill="#111827">Tools（工具）</text>
+  <text x="420" y="378" text-anchor="middle" dominant-baseline="middle" font-size="15" font-style="italic" fill="#1f2937">检索 (Retrieval)、计算器 (Calculator)、代码 (Code)、</text>
+  <text x="420" y="397" text-anchor="middle" dominant-baseline="middle" font-size="15" font-style="italic" fill="#1f2937">搜索 (Search)、文件操作 (File Operations)……</text>
+
+  <!-- Agent actions -->
+  <rect x="30" y="446" width="780" height="72" rx="14" fill="#ede9fe" stroke="#8b5cf6" stroke-width="2"/>
+  <text x="420" y="482" text-anchor="middle" dominant-baseline="middle" font-size="17" font-weight="bold" fill="#111827">Agent actions：工具调用 (tool call)、交互 (interaction)、回应用户 (response to users)</text>
+
+  <!-- Environment -->
+  <rect x="900" y="88" width="272" height="430" rx="18" fill="#fce7f3" stroke="#ec4899" stroke-width="2"/>
+  <text x="1036" y="130" text-anchor="middle" dominant-baseline="middle" font-size="19" font-weight="bold" fill="#111827">Environment</text>
+  <text x="1036" y="157" text-anchor="middle" dominant-baseline="middle" font-size="17" font-weight="bold" fill="#1f2937">(external world) 外部环境</text>
+  <text x="1036" y="215" text-anchor="middle" dominant-baseline="middle" font-size="15" font-style="italic" fill="#1f2937">桌面操作系统</text>
+  <text x="1036" y="242" text-anchor="middle" dominant-baseline="middle" font-size="14" fill="#4b5563">Desktop OS</text>
+  <text x="1036" y="278" text-anchor="middle" dominant-baseline="middle" font-size="15" font-style="italic" fill="#1f2937">网页浏览器</text>
+  <text x="1036" y="305" text-anchor="middle" dominant-baseline="middle" font-size="14" fill="#4b5563">Web browser</text>
+  <text x="1036" y="341" text-anchor="middle" dominant-baseline="middle" font-size="15" font-style="italic" fill="#1f2937">移动应用</text>
+  <text x="1036" y="368" text-anchor="middle" dominant-baseline="middle" font-size="14" fill="#4b5563">Mobile apps</text>
+  <text x="1036" y="404" text-anchor="middle" dominant-baseline="middle" font-size="15" font-style="italic" fill="#1f2937">游戏</text>
+  <text x="1036" y="431" text-anchor="middle" dominant-baseline="middle" font-size="14" fill="#4b5563">Games</text>
+  <text x="1036" y="467" text-anchor="middle" dominant-baseline="middle" font-size="15" font-style="italic" fill="#1f2937">数据库</text>
+  <text x="1036" y="494" text-anchor="middle" dominant-baseline="middle" font-size="14" fill="#4b5563">Databases · etc.</text>
+
+  <!-- downward arrows -->
+  <line x1="222" y1="158" x2="222" y2="196" stroke="#1f2937" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="617" y1="158" x2="617" y2="196" stroke="#1f2937" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="420" y1="276" x2="420" y2="318" stroke="#1f2937" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="420" y1="406" x2="420" y2="444" stroke="#1f2937" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- observe: Environment -> LLM Core -->
+  <line x1="898" y1="237" x2="812" y2="237" stroke="#1f2937" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="855" y="222" text-anchor="middle" font-size="16" font-style="italic" fill="#1f2937">observe</text>
+  <!-- act: Agent actions -> Environment -->
+  <line x1="812" y1="482" x2="898" y2="482" stroke="#1f2937" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="855" y="467" text-anchor="middle" font-size="16" font-style="italic" fill="#1f2937">act</text>
+</svg>

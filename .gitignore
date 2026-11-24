@@ -1,0 +1,8 @@
+# macOS
+.DS_Store
+
+# 本地协作配置
+.workbuddy/
+
+# PDF 逐页导出图与素材中间产物，只做发布用，不入库
+pdf-pages/

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" width="680" height="400" font-family="PingFang SC, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#888780"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="680" height="400" fill="#FFFFFF"/>
+  <text x="340" y="30" text-anchor="middle" font-size="15" font-weight="bold" fill="#2C2C2A">Lecture 01 · What Are Agentic Systems?</text>
+  <text x="340" y="52" text-anchor="middle" font-size="11.5" fill="#5F5E5A">六段主线 + 七类必备问题：一张图看全本讲</text>
+
+  <g font-size="12">
+    <rect x="18" y="82" width="95" height="72" rx="8" fill="#E6F1FB" stroke="#185FA5" stroke-width="0.5"/>
+    <text x="65.5" y="106" text-anchor="middle" font-weight="bold" fill="#0C447C">① 定义</text>
+    <text x="65.5" y="126" text-anchor="middle" font-size="10.5" fill="#0C447C">是什么 / 不是什么</text>
+    <text x="65.5" y="142" text-anchor="middle" font-size="10.5" fill="#0C447C">谁决定下一步</text>
+
+    <rect x="127" y="82" width="95" height="72" rx="8" fill="#E6F1FB" stroke="#185FA5" stroke-width="0.5"/>
+    <text x="174.5" y="106" text-anchor="middle" font-weight="bold" fill="#0C447C">② 动机</text>
+    <text x="174.5" y="126" text-anchor="middle" font-size="10.5" fill="#0C447C">裸模型缺什么</text>
+    <text x="174.5" y="142" text-anchor="middle" font-size="10.5" fill="#0C447C">系统补什么</text>
+
+    <rect x="236" y="82" width="95" height="72" rx="8" fill="#E6F1FB" stroke="#185FA5" stroke-width="0.5"/>
+    <text x="283.5" y="106" text-anchor="middle" font-weight="bold" fill="#0C447C">③ 演化</text>
+    <text x="283.5" y="126" text-anchor="middle" font-size="10.5" fill="#0C447C">ACTOR → RL</text>
+    <text x="283.5" y="142" text-anchor="middle" font-size="10.5" fill="#0C447C">→ LLM Agent</text>
+
+    <rect x="345" y="82" width="95" height="72" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.5"/>
+    <text x="392.5" y="106" text-anchor="middle" font-weight="bold" fill="#3C3489">④ 机制</text>
+    <text x="392.5" y="126" text-anchor="middle" font-size="10.5" fill="#3C3489">Loop / Reasoning</text>
+    <text x="392.5" y="142" text-anchor="middle" font-size="10.5" fill="#3C3489">Memory</text>
+
+    <rect x="454" y="82" width="95" height="72" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.5"/>
+    <text x="501.5" y="106" text-anchor="middle" font-weight="bold" fill="#3C3489">⑤ 拼装</text>
+    <text x="501.5" y="126" text-anchor="middle" font-size="10.5" fill="#3C3489">RAG / Tool</text>
+    <text x="501.5" y="142" text-anchor="middle" font-size="10.5" fill="#3C3489">MCP / Context</text>
+
+    <rect x="563" y="82" width="99" height="72" rx="8" fill="#9FE1CB" stroke="#1D9E75" stroke-width="0.5"/>
+    <text x="612.5" y="106" text-anchor="middle" font-weight="bold" fill="#04342C">⑥ 可靠</text>
+    <text x="612.5" y="126" text-anchor="middle" font-size="10.5" fill="#04342C">评测 / 安全</text>
+    <text x="612.5" y="142" text-anchor="middle" font-size="10.5" fill="#04342C">稳定交付</text>
+
+    <line x1="114" y1="118" x2="125" y2="118" stroke="#888780" stroke-width="1.2" marker-end="url(#arrow)"/>
+    <line x1="223" y1="118" x2="234" y2="118" stroke="#888780" stroke-width="1.2" marker-end="url(#arrow)"/>
+    <line x1="332" y1="118" x2="343" y2="118" stroke="#888780" stroke-width="1.2" marker-end="url(#arrow)"/>
+    <line x1="441" y1="118" x2="452" y2="118" stroke="#888780" stroke-width="1.2" marker-end="url(#arrow)"/>
+    <line x1="550" y1="118" x2="561" y2="118" stroke="#888780" stroke-width="1.2" marker-end="url(#arrow)"/>
+  </g>
+
+  <text x="18" y="188" font-size="12" font-weight="bold" fill="#2C2C2A">七类必备问题 → 本讲落点</text>
+  <g font-size="10.5" fill="#5F5E5A">
+    <text x="18" y="210">定义与边界 → ①　动机 → ②　核心机制 → ④　设计选择 → ④⑤</text>
+    <text x="18" y="228">演化脉络 → ③　工程落地 → ⑤　评测与局限 → ⑥</text>
+  </g>
+
+  <rect x="18" y="248" width="644" height="132" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="0.5"/>
+  <text x="34" y="272" font-size="12" font-weight="bold" fill="#2C2C2A">来源分层（读的时候始终分清这句话从哪来）</text>
+  <rect x="34" y="288" width="14" height="14" rx="3" fill="#E6F1FB" stroke="#185FA5" stroke-width="0.5"/>
+  <text x="56" y="300" font-size="11" fill="#2C2C2A">课件锚点（原讲义 p.XX）：主线、原图、实验数字</text>
+  <rect x="34" y="312" width="14" height="14" rx="3" fill="#9FE1CB" stroke="#1D9E75" stroke-width="0.5"/>
+  <text x="56" y="324" font-size="11" fill="#2C2C2A">扩展来源（作者, 年份 + 链接）：课件没讲但领域必备</text>
+  <rect x="34" y="336" width="14" height="14" rx="3" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.5"/>
+  <text x="56" y="348" font-size="11" fill="#2C2C2A">笔记补充（标「笔记补充」）：铺垫、类比、直观例子</text>
+  <text x="34" y="370" font-size="10.5" fill="#5F5E5A">PPT 是线索、锚点、素材，不是大纲上限、叙述顺序或事实最终依据</text>
+</svg>
