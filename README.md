@@ -12,7 +12,7 @@
 Lecture01-Introduction-to-Agentic-Systems/
 ├── Lecture01-Introduction-to-Agentic-Systems.md    正文，图片走相对路径 figures/
 ├── Lecture01-Introduction-to-Agentic-Systems.pdf   排版版，适合手机、平板阅读
-├── slides/                                         本讲原始课件 PDF
+├── Lecture01：Introduction — What Are Agentic Systems?.pdf   本讲原始课件 PDF，与笔记同级
 └── figures/                                        正文引用的图（自绘 SVG / 原讲义裁图）
 ```
 
@@ -20,7 +20,7 @@ Lecture01-Introduction-to-Agentic-Systems/
 
 | 讲次 | 主题 | 正文 | PDF | 课件 | 一句话说明 |
 | --- | --- | --- | --- | --- | --- |
-| 01 | Introduction — What Are Agentic Systems? | [md](Lecture01-Introduction-to-Agentic-Systems/Lecture01-Introduction-to-Agentic-Systems.md) | [pdf](Lecture01-Introduction-to-Agentic-Systems/Lecture01-Introduction-to-Agentic-Systems.pdf) | [slides](Lecture01-Introduction-to-Agentic-Systems/slides/Lecture01%EF%BC%9AIntroduction%20%E2%80%94%20What%20Are%20Agentic%20Systems%3F.pdf) | Agent 与 Workflow 的分界在控制流归谁；一条 Observe → Reason → Act 的循环，加上推理、记忆、工具、环境四块支撑，以及随之而来的可靠性、成本与安全账 |
+| 01 | Introduction — What Are Agentic Systems? | [md](Lecture01-Introduction-to-Agentic-Systems/Lecture01-Introduction-to-Agentic-Systems.md) | [pdf](Lecture01-Introduction-to-Agentic-Systems/Lecture01-Introduction-to-Agentic-Systems.pdf) | [slides](Lecture01-Introduction-to-Agentic-Systems/Lecture01%EF%BC%9AIntroduction%20%E2%80%94%20What%20Are%20Agentic%20Systems%3F.pdf) | Agent 与 Workflow 的分界在控制流归谁；一条 Observe → Reason → Act 的循环，加上推理、记忆、工具、环境四块支撑，以及随之而来的可靠性、成本与安全账 |
 | 02 | LLMs for Builders | 整理中 | —— | —— | 从「预测下一个 token」一路推出架构、训练、推理与上下文工程对 Agent 的限制 |
 | 03 | Retrieval-Augmented Generation (RAG) | 整理中 | —— | —— | 把知识搬到外部索引，检索定上限、生成定下限，Agentic RAG 把检索决策也交给模型 |
 | 04–09 | Tool Use / Frameworks / Agent Design / Memory / Multi-Agent / Optimization | 待整理 | —— | —— | 后续按讲次陆续上传 |

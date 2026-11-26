@@ -509,7 +509,7 @@ Reflexion 证明了一个 Agent 能把自己的失败变成经验。如果把「
 
 **课件来源**
 
-1. Stanford CS329Z. Lecture 01: Introduction — What Are Agentic Systems? 原讲义 pp.1–71. [原始讲义](slides/Lecture01%EF%BC%9AIntroduction%20%E2%80%94%20What%20Are%20Agentic%20Systems%3F.pdf)
+1. Stanford CS329Z. Lecture 01: Introduction — What Are Agentic Systems? 原讲义 pp.1–71. [原始讲义](Lecture01%EF%BC%9AIntroduction%20%E2%80%94%20What%20Are%20Agentic%20Systems%3F.pdf)
 2. D. Strömberg 等. The generative AI learning penalty: evidence from Chinese secondary education. 预印本, 2026（原讲义 p.14）.
 3. Anthropic. How AI assistance impacts coding speed and skill formation（原讲义 p.15；样本量图面未标注，需回原文确认）.
 
