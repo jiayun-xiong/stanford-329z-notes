@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1100 700" width="1100" height="700">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <g font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Helvetica Neue',Arial,sans-serif">
+    <!-- 标题 -->
+    <text x="60" y="72" font-size="40" font-weight="700" fill="#111827">Reasoning LLM</text>
+
+    <!-- 中间分隔线 -->
+    <line x1="560" y1="105" x2="560" y2="620" stroke="#111827" stroke-width="2"/>
+
+    <!-- 左列：Query -->
+    <text x="130" y="122" font-size="22" fill="#111827">Query</text>
+    <rect x="130" y="138" width="318" height="136" rx="4" ry="4" fill="#fbbf24"/>
+    <text x="150" y="170" font-size="18" fill="#111827">夹克原价 $80。商店先提价 25%，</text>
+    <text x="150" y="200" font-size="18" fill="#111827">再对新价格打折 25%。</text>
+    <text x="150" y="230" font-size="18" fill="#111827">最终价格是多少？</text>
+
+    <!-- 左列：Traditional LLM -->
+    <text x="130" y="322" font-size="22" fill="#111827">Traditional LLM</text>
+    <rect x="130" y="338" width="318" height="182" rx="4" ry="4" fill="#bae6fd"/>
+    <text x="150" y="372" font-size="18" fill="#0f172a">提价 25% 后，夹克价格为：</text>
+    <text x="150" y="404" font-size="18" fill="#0f172a">$80 × 1.25 = $100。</text>
+    <text x="150" y="444" font-size="18" fill="#0f172a">25% 的折扣适用于这个新价格：</text>
+    <text x="150" y="476" font-size="18" fill="#0f172a">$100 × 0.75 = $75。</text>
+
+    <!-- 右列：Reasoning LLM -->
+    <text x="595" y="122" font-size="22" fill="#111827">Reasoning LLM</text>
+    <rect x="595" y="138" width="470" height="466" rx="4" ry="4" fill="#bae6fd"/>
+    <text x="615" y="172" font-size="18" fill="#0f172a">加 25% 再减 25% 似乎相互抵消，</text>
+    <text x="615" y="202" font-size="18" fill="#0f172a">最终价格似乎还是 $80。</text>
+    <text x="615" y="246" font-size="18" fill="#0f172a">等等……这种抵消要求两个百分比</text>
+    <text x="615" y="276" font-size="18" fill="#0f172a">基于同一个基数。这里折扣是基于</text>
+    <text x="615" y="306" font-size="18" fill="#0f172a">提价后的价格。</text>
+    <text x="615" y="350" font-size="18" fill="#0f172a">所以提价是 $80 的 25%，即 $20，</text>
+    <text x="615" y="380" font-size="18" fill="#0f172a">价格变为 $100。然后折扣是 $100 的</text>
+    <text x="615" y="410" font-size="18" fill="#0f172a">25%，即 $25，价格变为 $75。</text>
+    <text x="615" y="454" font-size="18" fill="#0f172a">让我验算一下：$80 + $20 − $25 = $75。</text>
+    <text x="615" y="484" font-size="18" fill="#0f172a">没错。</text>
+    <text x="615" y="528" font-size="18" fill="#0f172a">这件夹克的最终价格是 $75，</text>
+    <text x="615" y="558" font-size="18" fill="#0f172a">比原价低 $5。</text>
+
+    <!-- 来源 -->
+    <text x="595" y="642" font-size="13" fill="#6b7280">图片灵感来源：Sebastian Raschka</text>
+    <text x="595" y="662" font-size="13" fill="#6b7280">Controlling Reasoning Effort in LLMs</text>
+  </g>
+</svg>

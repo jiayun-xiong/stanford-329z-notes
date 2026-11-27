@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1100 1160" width="1100" height="1160">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#6b7280"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <g font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Helvetica Neue',Arial,sans-serif">
+    <!-- 标题 -->
+    <text x="550" y="58" text-anchor="middle" font-size="30" font-weight="700" fill="#111827">Decoder-only Transformer 架构</text>
+    <text x="550" y="90" text-anchor="middle" font-size="15" fill="#6b7280">Token → Embedding + Positional Encoding → N × Transformer Block → LM Head → Softmax → 下一个 token 分布</text>
+
+    <!-- 顶部：下一个 token 分布（四个 Softmax 输出） -->
+    <text x="550" y="126" text-anchor="middle" font-size="16" fill="#4b5563">下一个 token 的概率分布</text>
+    <g>
+      <g transform="translate(140,140)">
+        <rect x="0" y="0" width="180" height="42" rx="20" ry="20" fill="#ffffff" stroke="#374151" stroke-width="2"/>
+        <circle cx="24" cy="21" r="7" fill="#dc2626"/><circle cx="48" cy="21" r="7" fill="#dc2626"/><circle cx="72" cy="21" r="7" fill="#dc2626"/><circle cx="96" cy="21" r="7" fill="#dc2626"/><circle cx="120" cy="21" r="7" fill="#dc2626"/><circle cx="144" cy="21" r="7" fill="#dc2626"/>
+        <text x="164" y="27" font-size="16" fill="#6b7280">…</text>
+      </g>
+      <g transform="translate(370,140)">
+        <rect x="0" y="0" width="180" height="42" rx="20" ry="20" fill="#ffffff" stroke="#374151" stroke-width="2"/>
+        <circle cx="24" cy="21" r="7" fill="#dc2626"/><circle cx="48" cy="21" r="7" fill="#dc2626"/><circle cx="72" cy="21" r="7" fill="#dc2626"/><circle cx="96" cy="21" r="7" fill="#dc2626"/><circle cx="120" cy="21" r="7" fill="#dc2626"/><circle cx="144" cy="21" r="7" fill="#dc2626"/>
+        <text x="164" y="27" font-size="16" fill="#6b7280">…</text>
+      </g>
+      <g transform="translate(600,140)">
+        <rect x="0" y="0" width="180" height="42" rx="20" ry="20" fill="#ffffff" stroke="#374151" stroke-width="2"/>
+        <circle cx="24" cy="21" r="7" fill="#dc2626"/><circle cx="48" cy="21" r="7" fill="#dc2626"/><circle cx="72" cy="21" r="7" fill="#dc2626"/><circle cx="96" cy="21" r="7" fill="#dc2626"/><circle cx="120" cy="21" r="7" fill="#dc2626"/><circle cx="144" cy="21" r="7" fill="#dc2626"/>
+        <text x="164" y="27" font-size="16" fill="#6b7280">…</text>
+      </g>
+      <g transform="translate(830,140)">
+        <rect x="0" y="0" width="130" height="42" rx="20" ry="20" fill="#ffffff" stroke="#374151" stroke-width="2"/>
+        <circle cx="24" cy="21" r="7" fill="#dc2626"/><circle cx="48" cy="21" r="7" fill="#dc2626"/><circle cx="72" cy="21" r="7" fill="#dc2626"/><circle cx="96" cy="21" r="7" fill="#dc2626"/>
+      </g>
+    </g>
+
+    <!-- Softmax 节点 -->
+    <rect x="470" y="232" width="160" height="48" rx="12" ry="12" fill="#ede9fe" stroke="#8b5cf6" stroke-width="2"/>
+    <text x="550" y="257" text-anchor="middle" dominant-baseline="middle" font-size="19" font-weight="600" fill="#5b21b6">Softmax</text>
+
+    <!-- Softmax → 四个分布 -->
+    <g fill="none" stroke="#6b7280" stroke-width="2" marker-end="url(#arrow)">
+      <path d="M 530 232 C 400 205, 250 200, 230 182"/>
+      <path d="M 520 232 C 460 205, 470 200, 460 182"/>
+      <path d="M 580 232 C 640 205, 630 200, 690 182"/>
+      <path d="M 570 232 C 700 205, 850 200, 895 182"/>
+    </g>
+
+    <!-- LM Head -->
+    <rect x="470" y="312" width="160" height="48" rx="12" ry="12" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+    <text x="550" y="337" text-anchor="middle" dominant-baseline="middle" font-size="19" font-weight="600" fill="#991b1b">LM Head</text>
+    <path d="M 550 312 L 550 280" fill="none" stroke="#6b7280" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <!-- Layer Norm -->
+    <rect x="470" y="392" width="160" height="42" rx="12" ry="12" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+    <text x="550" y="413" text-anchor="middle" dominant-baseline="middle" font-size="17" font-weight="600" fill="#374151">Layer Norm</text>
+    <path d="M 550 392 L 550 360" fill="none" stroke="#6b7280" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <!-- Transformer Block（展开，× N） -->
+    <rect x="290" y="466" width="520" height="368" rx="16" ry="16" fill="#fff7f7" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="8 5"/>
+    <rect x="660" y="452" width="96" height="30" rx="15" ry="15" fill="#dc2626"/>
+    <text x="708" y="467" text-anchor="middle" dominant-baseline="middle" font-size="16" font-weight="700" fill="#ffffff">× N</text>
+    <text x="550" y="494" text-anchor="middle" font-size="18" font-weight="700" fill="#991b1b">Transformer Block</text>
+
+    <!-- Block 内部：输入向量网格 -->
+    <g>
+      <rect x="470" y="510" width="160" height="36" rx="10" ry="10" fill="#ffffff" stroke="#9ca3af" stroke-width="1.8"/>
+      <circle cx="492" cy="528" r="6" fill="#9ca3af"/><circle cx="518" cy="528" r="6" fill="#9ca3af"/><circle cx="544" cy="528" r="6" fill="#22c55e"/><circle cx="570" cy="528" r="6" fill="#22c55e"/><circle cx="596" cy="528" r="6" fill="#22c55e"/><circle cx="622" cy="528" r="6" fill="#f97316"/><text x="458" y="533" text-anchor="end" font-size="13" fill="#6b7280">输入向量</text>
+    </g>
+
+    <!-- Masked Multi-Head Attention -->
+    <rect x="400" y="576" width="300" height="44" rx="10" ry="10" fill="#dbeafe" stroke="#3b82f6" stroke-width="2"/>
+    <text x="550" y="598" text-anchor="middle" dominant-baseline="middle" font-size="17" font-weight="600" fill="#1e3a8a">Masked Multi-Head Attention</text>
+    <path d="M 550 546 L 550 576" fill="none" stroke="#6b7280" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <!-- Add & Norm 1 -->
+    <rect x="400" y="640" width="300" height="40" rx="10" ry="10" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+    <text x="550" y="660" text-anchor="middle" dominant-baseline="middle" font-size="16" font-weight="600" fill="#374151">Add &amp; Norm</text>
+    <path d="M 550 620 L 550 640" fill="none" stroke="#6b7280" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <!-- Feed Forward -->
+    <rect x="400" y="700" width="300" height="44" rx="10" ry="10" fill="#ffedd5" stroke="#f97316" stroke-width="2"/>
+    <text x="550" y="722" text-anchor="middle" dominant-baseline="middle" font-size="17" font-weight="600" fill="#9a3412">Feed Forward</text>
+    <path d="M 550 680 L 550 700" fill="none" stroke="#6b7280" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <!-- Add & Norm 2 -->
+    <rect x="400" y="764" width="300" height="40" rx="10" ry="10" fill="#f3f4f6" stroke="#9ca3af" stroke-width="2"/>
+    <text x="550" y="784" text-anchor="middle" dominant-baseline="middle" font-size="16" font-weight="600" fill="#374151">Add &amp; Norm</text>
+    <path d="M 550 744 L 550 764" fill="none" stroke="#6b7280" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <!-- 输出向量网格 -->
+    <g>
+      <rect x="470" y="808" width="160" height="20" rx="8" ry="8" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+      <circle cx="492" cy="818" r="5" fill="#dc2626"/><circle cx="518" cy="818" r="5" fill="#dc2626"/><circle cx="544" cy="818" r="5" fill="#dc2626"/><circle cx="570" cy="818" r="5" fill="#dc2626"/><circle cx="596" cy="818" r="5" fill="#dc2626"/><circle cx="622" cy="818" r="5" fill="#dc2626"/>
+    </g>
+    <path d="M 550 466 L 550 434" fill="none" stroke="#6b7280" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <!-- Token Embedding + Positional Encoding -->
+    <text x="550" y="884" text-anchor="middle" font-size="16" fill="#4b5563">Token Embedding + Positional Encoding</text>
+    <g>
+      <!-- 四个 embedding 向量 -->
+      <g transform="translate(150,900)">
+        <rect x="0" y="0" width="160" height="40" rx="12" ry="12" fill="#ffffff" stroke="#374151" stroke-width="1.8"/>
+        <circle cx="20" cy="20" r="6" fill="#111827"/><circle cx="44" cy="20" r="6" fill="#111827"/><circle cx="68" cy="20" r="6" fill="#111827"/><circle cx="92" cy="20" r="6" fill="#111827"/><circle cx="116" cy="20" r="6" fill="#111827"/>
+        <text x="142" y="26" font-size="14" fill="#6b7280">…</text>
+      </g>
+      <g transform="translate(380,900)">
+        <rect x="0" y="0" width="160" height="40" rx="12" ry="12" fill="#ffffff" stroke="#374151" stroke-width="1.8"/>
+        <circle cx="20" cy="20" r="6" fill="#9ca3af"/><circle cx="44" cy="20" r="6" fill="#9ca3af"/><circle cx="68" cy="20" r="6" fill="#9ca3af"/><circle cx="92" cy="20" r="6" fill="#22c55e"/><circle cx="116" cy="20" r="6" fill="#22c55e"/>
+        <text x="142" y="26" font-size="14" fill="#6b7280">…</text>
+      </g>
+      <g transform="translate(610,900)">
+        <rect x="0" y="0" width="160" height="40" rx="12" ry="12" fill="#ffffff" stroke="#374151" stroke-width="1.8"/>
+        <circle cx="20" cy="20" r="6" fill="#22c55e"/><circle cx="44" cy="20" r="6" fill="#22c55e"/><circle cx="68" cy="20" r="6" fill="#22c55e"/><circle cx="92" cy="20" r="6" fill="#f97316"/><circle cx="116" cy="20" r="6" fill="#f97316"/>
+        <text x="142" y="26" font-size="14" fill="#6b7280">…</text>
+      </g>
+      <g transform="translate(840,900)">
+        <rect x="0" y="0" width="130" height="40" rx="12" ry="12" fill="#ffffff" stroke="#374151" stroke-width="1.8"/>
+        <circle cx="20" cy="20" r="6" fill="#f97316"/><circle cx="44" cy="20" r="6" fill="#f97316"/><circle cx="68" cy="20" r="6" fill="#f97316"/><circle cx="92" cy="20" r="6" fill="#f97316"/>
+      </g>
+    </g>
+
+    <!-- Embedding → Block 的连线 -->
+    <g fill="none" stroke="#6b7280" stroke-width="2" marker-end="url(#arrow)">
+      <path d="M 230 900 C 250 865, 400 850, 470 824"/>
+      <path d="M 460 900 C 480 870, 520 850, 520 830"/>
+      <path d="M 690 900 C 670 870, 580 850, 580 830"/>
+      <path d="M 905 900 C 880 865, 700 850, 630 824"/>
+    </g>
+
+    <!-- Token 框 -->
+    <text x="92" y="1002" font-size="16" fill="#6b7280">Token</text>
+    <g font-size="18" font-weight="600" fill="#111827" text-anchor="middle" dominant-baseline="middle">
+      <rect x="170" y="978" width="120" height="48" rx="6" ry="6" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+      <text x="230" y="1002">The</text>
+      <rect x="400" y="978" width="120" height="48" rx="6" ry="6" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+      <text x="460" y="1002">class</text>
+      <rect x="630" y="978" width="120" height="48" rx="6" ry="6" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+      <text x="690" y="1002">was</text>
+      <rect x="860" y="978" width="120" height="48" rx="6" ry="6" fill="#ffffff" stroke="#111827" stroke-width="2"/>
+      <text x="920" y="1002">about</text>
+    </g>
+    <g fill="none" stroke="#6b7280" stroke-width="2" marker-end="url(#arrow)">
+      <path d="M 230 978 L 230 940"/>
+      <path d="M 460 978 L 460 940"/>
+      <path d="M 690 978 L 690 940"/>
+      <path d="M 920 978 L 920 940"/>
+    </g>
+
+    <!-- 说明 -->
+    <text x="550" y="1070" text-anchor="middle" font-size="14" fill="#6b7280">× N 表示同一 Transformer Block 重复堆叠 N 层；Masked Attention 保证第 t 步只能看到前文 token。</text>
+  </g>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1100 620" width="1100" height="620">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <g font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Helvetica Neue',Arial,sans-serif">
+    <!-- 标题 -->
+    <text x="60" y="82" font-size="36" font-weight="700" fill="#111827">Full Softmax Attention 与 Linear Attention 对比</text>
+
+    <!-- 中间分隔线 -->
+    <line x1="550" y1="128" x2="550" y2="548" stroke="#111827" stroke-width="3"/>
+
+    <!-- 左列标题 -->
+    <text x="70" y="158" font-size="26" fill="#111827">Full Softmax Attention</text>
+    <!-- 右列标题 -->
+    <text x="600" y="158" font-size="26" fill="#111827">Linear Attention</text>
+
+    <!-- 左列内容 -->
+    <g font-size="21" fill="#1f2937">
+      <text x="95" y="232">- 上下文长度上的复杂度：O(n²)</text>
+      <text x="95" y="316">- 所有 token 都能回溯到此前所有 token</text>
+      <text x="140" y="362">- 有利于长上下文</text>
+      <text x="95" y="450">- KV Cache（显存）随长度 O(n) 增长</text>
+    </g>
+
+    <!-- 右列内容 -->
+    <g font-size="21" fill="#1f2937">
+      <text x="625" y="232">- 上下文长度上的复杂度：O(n)</text>
+      <text x="625" y="316">- 新 token 与压缩后的状态表示交互</text>
+      <text x="670" y="362">- 长上下文更难处理</text>
+      <text x="625" y="450">- 状态表示占用恒定显存</text>
+    </g>
+
+    <!-- 底部提示 -->
+    <text x="550" y="585" text-anchor="middle" font-size="15" fill="#6b7280">权衡：全注意力细节完整但成本平方增长；线性注意力高效但压缩状态会丢失长程细节。</text>
+  </g>
+</svg>

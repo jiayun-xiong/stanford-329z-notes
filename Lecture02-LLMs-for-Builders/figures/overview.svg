@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 350" width="680" height="350" font-family="PingFang SC, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#888780"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="680" height="350" fill="#FFFFFF"/>
+  <text x="340" y="28" text-anchor="middle" font-size="15" font-weight="bold" fill="#2C2C2A">Lecture 02 · LLMs for Builders</text>
+  <text x="340" y="49" text-anchor="middle" font-size="11.5" fill="#5F5E5A">从「模型怎么工作」推到「应用会撞上什么限制」：一条因果链</text>
+
+  <g font-size="12">
+    <rect x="18" y="74" width="122" height="70" rx="8" fill="#E6F1FB" stroke="#185FA5" stroke-width="0.5"/>
+    <text x="79" y="97" text-anchor="middle" font-weight="bold" fill="#0C447C">① 语言模型</text>
+    <text x="79" y="116" text-anchor="middle" font-size="10.5" fill="#0C447C">下一个 token 的分布</text>
+    <text x="79" y="132" text-anchor="middle" font-size="10.5" fill="#0C447C">采样即生成</text>
+
+    <rect x="154" y="74" width="122" height="70" rx="8" fill="#E6F1FB" stroke="#185FA5" stroke-width="0.5"/>
+    <text x="215" y="97" text-anchor="middle" font-weight="bold" fill="#0C447C">② 架构</text>
+    <text x="215" y="116" text-anchor="middle" font-size="10.5" fill="#0C447C">Decoder-only</text>
+    <text x="215" y="132" text-anchor="middle" font-size="10.5" fill="#0C447C">Attention / Linear</text>
+
+    <rect x="290" y="74" width="122" height="70" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.5"/>
+    <text x="351" y="97" text-anchor="middle" font-weight="bold" fill="#3C3489">③ 训练</text>
+    <text x="351" y="116" text-anchor="middle" font-size="10.5" fill="#3C3489">Pre / Mid / Post</text>
+    <text x="351" y="132" text-anchor="middle" font-size="10.5" fill="#3C3489">RLVR / Agent</text>
+
+    <rect x="426" y="74" width="122" height="70" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.5"/>
+    <text x="487" y="97" text-anchor="middle" font-weight="bold" fill="#3C3489">④ 推理</text>
+    <text x="487" y="116" text-anchor="middle" font-size="10.5" fill="#3C3489">Prefill / Decode</text>
+    <text x="487" y="132" text-anchor="middle" font-size="10.5" fill="#3C3489">Test-time Scaling</text>
+
+    <rect x="562" y="74" width="100" height="70" rx="8" fill="#9FE1CB" stroke="#1D9E75" stroke-width="0.5"/>
+    <text x="612" y="97" text-anchor="middle" font-weight="bold" fill="#04342C">⑤ Agents</text>
+    <text x="612" y="116" text-anchor="middle" font-size="10" fill="#04342C">Structured I/O</text>
+    <text x="612" y="132" text-anchor="middle" font-size="10" fill="#04342C">Context</text>
+
+    <line x1="141" y1="109" x2="152" y2="109" stroke="#888780" stroke-width="1.2" marker-end="url(#arrow)"/>
+    <line x1="277" y1="109" x2="288" y2="109" stroke="#888780" stroke-width="1.2" marker-end="url(#arrow)"/>
+    <line x1="413" y1="109" x2="424" y2="109" stroke="#888780" stroke-width="1.2" marker-end="url(#arrow)"/>
+    <line x1="549" y1="109" x2="560" y2="109" stroke="#888780" stroke-width="1.2" marker-end="url(#arrow)"/>
+  </g>
+
+  <rect x="18" y="166" width="644" height="86" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="0.5"/>
+  <text x="34" y="189" font-size="12" font-weight="bold" fill="#2C2C2A">每一节都回答一个「凭什么」</text>
+  <g font-size="10.5" fill="#5F5E5A">
+    <text x="34" y="210">为什么能生成 → 因为建模概率分布　|　为什么长上下文贵 → O(n²) 与 KV Cache</text>
+    <text x="34" y="228">为什么模型有局限 → 训练数据与目标决定　|　为什么 Agent 要管上下文 → Context Rot</text>
+    <text x="34" y="246">结论：懂架构与推理成本，才能为 Agent 选对模型、搭对 scaffold。</text>
+  </g>
+
+  <text x="18" y="280" font-size="11" font-weight="bold" fill="#2C2C2A">来源分层</text>
+  <g font-size="10.5" fill="#5F5E5A">
+    <rect x="18" y="290" width="12" height="12" rx="2" fill="#E6F1FB" stroke="#185FA5" stroke-width="0.5"/>
+    <text x="36" y="300">课件锚点</text>
+    <rect x="210" y="290" width="12" height="12" rx="2" fill="#9FE1CB" stroke="#1D9E75" stroke-width="0.5"/>
+    <text x="228" y="300">扩展来源（作者, 年份 + 链接）</text>
+    <rect x="450" y="290" width="12" height="12" rx="2" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.5"/>
+    <text x="468" y="300">笔记补充（铺垫 / 类比）</text>
+  </g>
+  <text x="18" y="326" font-size="10" fill="#5F5E5A">PPT 覆盖主干；采样策略细节、训练阶段全景、推理成本、结构化输出与上下文工程由扩展来源补齐。</text>
+</svg>

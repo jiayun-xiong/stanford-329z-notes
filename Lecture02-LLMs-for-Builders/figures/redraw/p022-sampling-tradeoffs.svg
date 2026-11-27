@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1100 620" width="1100" height="620">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <g font-family="'PingFang SC','Hiragino Sans GB','Microsoft YaHei','Helvetica Neue',Arial,sans-serif">
+    <!-- 标题 -->
+    <text x="60" y="82" font-size="36" font-weight="700" fill="#111827">采样策略的取舍：任务类型 + 预算</text>
+    <text x="60" y="132" font-size="22" fill="#4b5563">没有全场景最优的 Sampling Strategy——两根轴交叉决定选择。</text>
+
+    <!-- 采样策略选型要点（原讲义 p.22） -->
+    <g font-size="23" fill="#1f2937">
+      <text x="70" y="205">• 每种 Sampling Strategy 的取舍不同</text>
+      <text x="70" y="264">• Temperature、Top-p / Top-k 用来调多样性</text>
+      <text x="70" y="323">• 选哪种策略取决于任务：</text>
+      <text x="122" y="382">– 数学 / 代码更可预测（低 Temperature）</text>
+      <text x="122" y="441">– 创意写作受益于更高多样性</text>
+      <text x="70" y="500">• 还取决于预算：beam search 的时间和显存复杂度更高</text>
+    </g>
+  </g>
+</svg>
