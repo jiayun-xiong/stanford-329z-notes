@@ -2,7 +2,7 @@
 
 把自己学过的东西讲清楚，是我检验「是否真懂」的方式。这个仓库收录斯坦福 CS329Z 课程的学习笔记：课件只当线索和锚点，笔记按「理解的逻辑」重排，把每一讲的主题讲到位。
 
-和另一个仓库的分工：`deep-learning-notes` 是深度学习基础（`Transformer` 从零到一那些），这里是 Agent 工程——模型、检索、工具、记忆、多智能体与优化。
+和另一个仓库的分工：[`deep-learning-notes`](https://github.com/jiayun-xiong/deep-learning-notes) 是深度学习基础（`Transformer` 从零到一那些），这里是 Agent 工程——模型、检索、工具、记忆、多智能体与优化。
 
 ## 关于我
 
