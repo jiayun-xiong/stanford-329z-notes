@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 640" width="1200" height="640">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#6b7280"/>
+    </marker>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#3b82f6"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <!-- 标题 -->
+  <text x="40" y="58" font-size="30" font-weight="bold" fill="#111827">Contextual Retrieval</text>
+
+  <!-- 浅灰流程背景 -->
+  <rect x="40" y="100" width="1120" height="470" rx="12" fill="#f9fafb" stroke="#e5e7eb" stroke-width="1.5"/>
+  <text x="550" y="134" font-size="16" font-weight="bold" fill="#374151" text-anchor="middle">预处理（PREPROCESSING，新增）</text>
+
+  <!-- Corpus 语料库 -->
+  <rect x="70" y="170" width="150" height="170" rx="8" fill="#f5f5f4" stroke="#d6d3d1" stroke-width="1.5"/>
+  <text x="145" y="192" font-size="14" font-weight="bold" fill="#4b5563" text-anchor="middle">Corpus</text>
+  <g stroke="#b8bcc4" stroke-width="1.2" fill="#ffffff">
+    <rect x="84" y="204" width="30" height="38" rx="2"/>
+    <rect x="122" y="204" width="30" height="38" rx="2"/>
+    <rect x="160" y="204" width="30" height="38" rx="2"/>
+    <rect x="84" y="248" width="30" height="38" rx="2"/>
+    <rect x="122" y="248" width="30" height="38" rx="2"/>
+    <rect x="160" y="248" width="30" height="38" rx="2"/>
+    <rect x="84" y="292" width="30" height="38" rx="2"/>
+    <rect x="122" y="292" width="30" height="38" rx="2" fill="#dbeafe" stroke="#3b82f6"/>
+    <rect x="160" y="292" width="30" height="38" rx="2"/>
+  </g>
+
+  <!-- Chunk 框 -->
+  <line x1="220" y1="245" x2="252" y2="245" stroke="#6b7280" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="255" y="188" width="120" height="36" rx="8" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="315" y="211" font-size="15" fill="#1f2937" text-anchor="middle">Chunk 1</text>
+  <rect x="255" y="230" width="120" height="36" rx="8" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="315" y="253" font-size="15" fill="#1f2937" text-anchor="middle">Chunk 2</text>
+  <rect x="255" y="272" width="120" height="36" rx="8" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="315" y="295" font-size="15" fill="#1f2937" text-anchor="middle">… Chunk X</text>
+  <path d="M 375 206 Q 400 206 405 245 Q 400 290 375 290" fill="none" stroke="#6b7280" stroke-width="2"/>
+  <line x1="405" y1="245" x2="442" y2="245" stroke="#6b7280" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- 提示框（新增步骤） -->
+  <circle cx="550" cy="176" r="13" fill="#f97316"/>
+  <text x="550" y="181" font-size="16" fill="#ffffff" text-anchor="middle">✦</text>
+  <rect x="445" y="190" width="210" height="170" rx="12" fill="#dbeafe" stroke="#3b82f6" stroke-width="2"/>
+  <text x="550" y="262" font-size="15" fill="#1f2937" text-anchor="middle">对每个 chunk 运行提示，</text>
+  <text x="550" y="290" font-size="15" fill="#1f2937" text-anchor="middle">使其在整篇文档中定位</text>
+
+  <!-- Corpus 直连提示框底部的长箭头 -->
+  <path d="M 145 340 L 145 388 L 550 388 L 550 362" fill="none" stroke="#6b7280" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- 说明小字 -->
+  <text x="250" y="438" font-size="13" fill="#4b5563">对每个提示，Claude 回复 50–100</text>
+  <text x="250" y="460" font-size="13" fill="#4b5563">token 的上下文，随后前置到</text>
+  <text x="250" y="482" font-size="13" fill="#4b5563">对应的 chunk 上。</text>
+
+  <!-- Context + Chunk 输出 -->
+  <line x1="550" y1="360" x2="550" y2="400" stroke="#6b7280" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="445" y="404" width="210" height="36" rx="8" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="550" y="427" font-size="14" fill="#1f2937" text-anchor="middle">Context 1 + Chunk 1</text>
+  <rect x="445" y="448" width="210" height="36" rx="8" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="550" y="471" font-size="14" fill="#1f2937" text-anchor="middle">Context 2 + Chunk 2</text>
+  <rect x="445" y="492" width="210" height="36" rx="8" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="550" y="515" font-size="14" fill="#1f2937" text-anchor="middle">Context X + Chunk X</text>
+
+  <!-- 汇合后分两路 -->
+  <path d="M 655 422 L 685 422 L 690 466 M 655 466 L 690 466 M 655 510 L 685 510 L 690 466" fill="none" stroke="#6b7280" stroke-width="2"/>
+  <line x1="690" y1="466" x2="718" y2="430" stroke="#6b7280" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="690" y1="466" x2="718" y2="528" stroke="#6b7280" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Embedding model -->
+  <rect x="722" y="398" width="160" height="64" rx="10" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.8"/>
+  <text x="802" y="434" font-size="15" font-weight="bold" fill="#1f2937" text-anchor="middle">Embedding model</text>
+  <!-- TF-IDF -->
+  <rect x="722" y="496" width="160" height="64" rx="10" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.8"/>
+  <text x="802" y="532" font-size="15" font-weight="bold" fill="#1f2937" text-anchor="middle">TF-IDF</text>
+
+  <text x="884" y="408" font-size="13" fill="#4b5563">Embeddings</text>
+  <text x="868" y="512" font-size="13" fill="#4b5563">TF-IDF vectors</text>
+  <line x1="882" y1="430" x2="958" y2="396" stroke="#6b7280" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="882" y1="528" x2="958" y2="528" stroke="#6b7280" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Vector DB / TF-IDF index -->
+  <rect x="960" y="352" width="160" height="88" rx="10" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.8"/>
+  <text x="1040" y="390" font-size="15" font-weight="bold" fill="#1f2937" text-anchor="middle">Vector</text>
+  <text x="1040" y="414" font-size="15" font-weight="bold" fill="#1f2937" text-anchor="middle">database</text>
+  <rect x="960" y="496" width="160" height="64" rx="10" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.8"/>
+  <text x="1040" y="532" font-size="15" font-weight="bold" fill="#1f2937" text-anchor="middle">TF-IDF index</text>
+
+  <!-- Query 气泡 -->
+  <path d="M 1020 214 L 1010 258 L 1030 236 Z" fill="#fef3e2" stroke="#f97316" stroke-width="2"/>
+  <rect x="690" y="125" width="330" height="112" rx="18" fill="#fef3e2" stroke="#f97316" stroke-width="2"/>
+  <text x="855" y="166" font-size="15" fill="#1f2937" text-anchor="middle">混合检索：embedding 抓语义，</text>
+  <text x="855" y="194" font-size="15" fill="#1f2937" text-anchor="middle">TF-IDF/BM25 抓精确词；</text>
+  <text x="855" y="222" font-size="15" fill="#1f2937" text-anchor="middle">结果合并。</text>
+
+  <!-- Query 图标 -->
+  <circle cx="1090" cy="272" r="15" fill="none" stroke="#4b5563" stroke-width="2"/>
+  <line x1="1101" y1="283" x2="1112" y2="294" stroke="#4b5563" stroke-width="2.5"/>
+  <text x="1090" y="305" font-size="13" fill="#4b5563" text-anchor="middle">Query</text>
+  <path d="M 1090 290 L 1090 352 L 1040 352" fill="none" stroke="#6b7280" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M 1090 290 L 1090 528 L 1122 528" fill="none" stroke="#6b7280" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- 两路结果合并输出 -->
+  <path d="M 1120 396 L 1150 396 L 1150 528 L 1122 528" fill="none" stroke="#6b7280" stroke-width="2"/>
+  <line x1="1150" y1="462" x2="1174" y2="462" stroke="#6b7280" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- 来源 -->
+  <text x="40" y="605" font-size="15" fill="#4b5563">https://www.anthropic.com/engineering/contextual-retrieval</text>
+</svg>

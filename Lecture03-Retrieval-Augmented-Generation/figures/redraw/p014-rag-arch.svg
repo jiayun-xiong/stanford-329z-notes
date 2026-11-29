@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 640" width="1200" height="640">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4b5563"/>
+    </marker>
+    <marker id="arrowGray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#9ca3af"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <!-- 标题 -->
+  <text x="30" y="58" font-size="28" font-weight="bold" fill="#111827">检索增强生成（Retrieval Augmented Generation, RAG）</text>
+
+  <!-- 顶部：端到端反向传播虚线（从生成器回到检索器） -->
+  <line x1="1040" y1="116" x2="205" y2="116" stroke="#9ca3af" stroke-width="2.5" stroke-dasharray="10 8" marker-end="url(#arrowGray)"/>
+  <text x="625" y="104" font-size="16" fill="#4b5563" text-anchor="middle">端到端反向传播穿过 q 和 p<tspan baseline-shift="sub" font-size="11">θ</tspan></text>
+
+  <!-- 左侧三个输入样例 (x)，与右侧三个输出一一对应 -->
+  <text x="20" y="170" font-size="13" fill="#4b5563">问答 / 问题查询</text>
+  <rect x="20" y="178" width="180" height="44" rx="8" fill="#d1fae5" stroke="#10b981" stroke-width="1.5"/>
+  <text x="110" y="205" font-size="14" fill="#1f2937" text-anchor="middle">定义“中耳” (x)</text>
+
+  <text x="20" y="262" font-size="13" fill="#4b5563">事实核验 / 事实查询</text>
+  <rect x="20" y="270" width="180" height="52" rx="8" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="110" y="292" font-size="13" fill="#1f2937" text-anchor="middle">巴拉克·奥巴马出生在</text>
+  <text x="110" y="311" font-size="13" fill="#1f2937" text-anchor="middle">夏威夷。 (x)</text>
+
+  <text x="20" y="350" font-size="13" fill="#4b5563">Jeopardy 问题生成 / 答案查询</text>
+  <rect x="20" y="358" width="180" height="42" rx="8" fill="#ede9fe" stroke="#8b5cf6" stroke-width="1.5"/>
+  <text x="110" y="385" font-size="14" fill="#1f2937" text-anchor="middle">《神曲》 (x)</text>
+
+  <!-- Retriever 大框 -->
+  <rect x="215" y="150" width="530" height="315" rx="22" fill="#f6fef9" stroke="#22c55e" stroke-width="2.5"/>
+  <text x="480" y="182" font-size="17" font-weight="bold" fill="#15803d" text-anchor="middle">Retriever p<tspan baseline-shift="sub" font-size="12">η</tspan>（非参数 / Non-Parametric）</text>
+
+  <text x="266" y="214" font-size="14" fill="#15803d" text-anchor="middle">Query Encoder</text>
+  <rect x="240" y="252" width="52" height="126" rx="10" fill="#10b981" stroke="#059669" stroke-width="1.5"/>
+  <text x="266" y="320" font-size="22" font-weight="bold" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">q</text>
+  <text x="322" y="308" font-size="15" font-weight="bold" fill="#1f2937" text-anchor="middle">q(x)</text>
+  <text x="375" y="330" font-size="17" font-weight="bold" fill="#1f2937" text-anchor="middle">MIPS</text>
+  <line x1="294" y1="315" x2="342" y2="326" stroke="#4b5563" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="412" y1="330" x2="572" y2="330" stroke="#4b5563" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <text x="625" y="214" font-size="14" fill="#15803d" text-anchor="middle">Document Index</text>
+  <text x="512" y="258" font-size="14" font-weight="bold" fill="#1f2937">d(z)</text>
+
+  <!-- 检索到的段落 z1..z4 -->
+  <rect x="625" y="234" width="90" height="38" rx="6" fill="#f5f5f4" stroke="#d6d3d1" stroke-width="1.5"/>
+  <text x="670" y="258" font-size="15" font-weight="bold" fill="#1f2937" text-anchor="middle">z4</text>
+  <rect x="610" y="272" width="90" height="38" rx="6" fill="#fce7f3" stroke="#ec4899" stroke-width="1.5"/>
+  <text x="655" y="296" font-size="15" font-weight="bold" fill="#1f2937" text-anchor="middle">z3</text>
+  <rect x="595" y="310" width="90" height="38" rx="6" fill="#dcfce7" stroke="#22c55e" stroke-width="1.5"/>
+  <text x="640" y="334" font-size="15" font-weight="bold" fill="#1f2937" text-anchor="middle">z2</text>
+  <rect x="580" y="348" width="90" height="52" rx="6" fill="#ede9fe" stroke="#8b5cf6" stroke-width="1.5"/>
+  <text x="625" y="380" font-size="15" font-weight="bold" fill="#1f2937" text-anchor="middle">z1</text>
+
+  <!-- 段落送入 Generator -->
+  <line x1="686" y1="330" x2="766" y2="330" stroke="#4b5563" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Generator 大框 -->
+  <rect x="760" y="150" width="170" height="315" rx="22" fill="#eff6ff" stroke="#3b82f6" stroke-width="2.5"/>
+  <text x="845" y="180" font-size="17" font-weight="bold" fill="#1d4ed8" text-anchor="middle">Generator p<tspan baseline-shift="sub" font-size="12">θ</tspan></text>
+  <text x="845" y="201" font-size="13" fill="#1d4ed8" text-anchor="middle">（参数 / Parametric）</text>
+  <rect x="805" y="252" width="80" height="126" rx="10" fill="#3b82f6" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="845" y="320" font-size="20" font-weight="bold" fill="#ffffff" text-anchor="middle" dominant-baseline="middle">p<tspan baseline-shift="sub" font-size="13">θ</tspan></text>
+  <text x="845" y="408" font-size="14" fill="#1d4ed8" text-anchor="middle">Marginalize（边际化）</text>
+
+  <!-- Generator 输出分三路，分别对应左侧三个输入样例 -->
+  <line x1="885" y1="315" x2="938" y2="315" stroke="#4b5563" stroke-width="2"/>
+  <line x1="938" y1="201" x2="938" y2="402" stroke="#4b5563" stroke-width="2"/>
+  <line x1="938" y1="201" x2="948" y2="201" stroke="#4b5563" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="938" y1="295" x2="948" y2="295" stroke="#4b5563" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="938" y1="402" x2="948" y2="402" stroke="#4b5563" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- 右侧三个输出样例 (y) -->
+  <text x="950" y="170" font-size="13" fill="#4b5563">问答：答案生成</text>
+  <rect x="950" y="178" width="232" height="46" rx="8" fill="#d1fae5" stroke="#10b981" stroke-width="1.5"/>
+  <text x="1066" y="207" font-size="13" fill="#1f2937" text-anchor="middle">中耳包括鼓室和三块听小骨。 (y)</text>
+
+  <text x="950" y="262" font-size="13" fill="#4b5563">事实核验：标签生成</text>
+  <rect x="950" y="270" width="232" height="50" rx="8" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="1066" y="301" font-size="14" fill="#1f2937" text-anchor="middle">支持 supports (y)</text>
+
+  <text x="950" y="350" font-size="13" fill="#4b5563">问题生成</text>
+  <rect x="950" y="358" width="232" height="88" rx="8" fill="#ede9fe" stroke="#8b5cf6" stroke-width="1.5"/>
+  <text x="1066" y="384" font-size="13" fill="#1f2937" text-anchor="middle">这部 14 世纪的作品分为三部分：</text>
+  <text x="1066" y="406" font-size="13" fill="#1f2937" text-anchor="middle">“地狱篇”“炼狱篇”与“天堂篇” (y)</text>
+
+  <!-- 三个输入样例汇入检索器 -->
+  <line x1="200" y1="200" x2="207" y2="200" stroke="#4b5563" stroke-width="2"/>
+  <line x1="207" y1="200" x2="207" y2="379" stroke="#4b5563" stroke-width="2"/>
+  <line x1="200" y1="379" x2="207" y2="379" stroke="#4b5563" stroke-width="2"/>
+  <line x1="207" y1="296" x2="238" y2="315" stroke="#4b5563" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- 底部 -->
+  <text x="30" y="520" font-size="16" fill="#4b5563">另见 REALM、DPR 等类似工作</text>
+  <text x="1170" y="520" font-size="16" fill="#8b5cf6" text-anchor="end">[Lewis et al., 2021]</text>
+</svg>

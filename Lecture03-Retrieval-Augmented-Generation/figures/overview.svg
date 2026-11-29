@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 350" width="680" height="350" font-family="PingFang SC, sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#888780"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="680" height="350" fill="#FFFFFF"/>
+  <text x="340" y="28" text-anchor="middle" font-size="15" font-weight="bold" fill="#2C2C2A">Lecture 03 · Retrieval-Augmented Generation (RAG)</text>
+  <text x="340" y="49" text-anchor="middle" font-size="11.5" fill="#5F5E5A">一条检索流水线 + 一个放进循环的 Agent：关口在哪，就在哪修</text>
+
+  <g font-size="12">
+    <rect x="18" y="74" width="98" height="72" rx="8" fill="#E6F1FB" stroke="#185FA5" stroke-width="0.5"/>
+    <text x="67" y="98" text-anchor="middle" font-weight="bold" fill="#0C447C">① 为什么</text>
+    <text x="67" y="117" text-anchor="middle" font-size="10.5" fill="#0C447C">动态 / 可引用</text>
+    <text x="67" y="133" text-anchor="middle" font-size="10.5" fill="#0C447C">补知识</text>
+
+    <rect x="130" y="74" width="98" height="72" rx="8" fill="#E6F1FB" stroke="#185FA5" stroke-width="0.5"/>
+    <text x="179" y="98" text-anchor="middle" font-weight="bold" fill="#0C447C">② 建索引</text>
+    <text x="179" y="117" text-anchor="middle" font-size="10.5" fill="#0C447C">Chunk / 上下文化</text>
+    <text x="179" y="133" text-anchor="middle" font-size="10.5" fill="#0C447C">RAPTOR / 图</text>
+
+    <rect x="242" y="74" width="98" height="72" rx="8" fill="#E6F1FB" stroke="#185FA5" stroke-width="0.5"/>
+    <text x="291" y="98" text-anchor="middle" font-weight="bold" fill="#0C447C">③ 检索</text>
+    <text x="291" y="117" text-anchor="middle" font-size="10.5" fill="#0C447C">BM25 / DPR</text>
+    <text x="291" y="133" text-anchor="middle" font-size="10.5" fill="#0C447C">ColBERT / ANN</text>
+
+    <rect x="354" y="74" width="98" height="72" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.5"/>
+    <text x="403" y="98" text-anchor="middle" font-weight="bold" fill="#3C3489">④ 生成</text>
+    <text x="403" y="117" text-anchor="middle" font-size="10.5" fill="#3C3489">Retriever-Reader</text>
+    <text x="403" y="133" text-anchor="middle" font-size="10.5" fill="#3C3489">RAG-Token/Sequence</text>
+
+    <rect x="466" y="74" width="98" height="72" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.5"/>
+    <text x="515" y="98" text-anchor="middle" font-weight="bold" fill="#3C3489">⑤ Agentic</text>
+    <text x="515" y="117" text-anchor="middle" font-size="10.5" fill="#3C3489">Self-RAG / CRAG</text>
+    <text x="515" y="133" text-anchor="middle" font-size="10.5" fill="#3C3489">Search-R1</text>
+
+    <rect x="578" y="74" width="84" height="72" rx="8" fill="#9FE1CB" stroke="#1D9E75" stroke-width="0.5"/>
+    <text x="620" y="98" text-anchor="middle" font-weight="bold" font-size="11" fill="#04342C">⑥ 如果失败</text>
+    <text x="620" y="117" text-anchor="middle" font-size="10" fill="#04342C">检索侧/读者侧</text>
+    <text x="620" y="133" text-anchor="middle" font-size="10" fill="#04342C">循环侧</text>
+
+    <line x1="117" y1="110" x2="128" y2="110" stroke="#888780" stroke-width="1.2" marker-end="url(#arrow)"/>
+    <line x1="229" y1="110" x2="240" y2="110" stroke="#888780" stroke-width="1.2" marker-end="url(#arrow)"/>
+    <line x1="341" y1="110" x2="352" y2="110" stroke="#888780" stroke-width="1.2" marker-end="url(#arrow)"/>
+    <line x1="453" y1="110" x2="464" y2="110" stroke="#888780" stroke-width="1.2" marker-end="url(#arrow)"/>
+    <line x1="565" y1="110" x2="576" y2="110" stroke="#888780" stroke-width="1.2" marker-end="url(#arrow)"/>
+  </g>
+
+  <rect x="18" y="166" width="644" height="86" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="0.5"/>
+  <text x="34" y="189" font-size="12" font-weight="bold" fill="#2C2C2A">七类必备问题 → 本讲落点</text>
+  <g font-size="10.5" fill="#5F5E5A">
+    <text x="34" y="210">定义边界 → ①　动机 → ①　核心机制 → ②③④　设计选择 → ②③⑤</text>
+    <text x="34" y="228">演化脉络 → ①(DrQA→RAG)　工程落地 → ②③　评测与局限 → ⑥</text>
+    <text x="34" y="246">贯穿全讲：检索质量决定上限，生成质量决定下限，循环决策决定何时停。</text>
+  </g>
+
+  <text x="18" y="280" font-size="11" font-weight="bold" fill="#2C2C2A">来源分层</text>
+  <g font-size="10.5" fill="#5F5E5A">
+    <rect x="18" y="290" width="12" height="12" rx="2" fill="#E6F1FB" stroke="#185FA5" stroke-width="0.5"/>
+    <text x="36" y="300">课件锚点</text>
+    <rect x="210" y="290" width="12" height="12" rx="2" fill="#9FE1CB" stroke="#1D9E75" stroke-width="0.5"/>
+    <text x="228" y="300">扩展来源（作者, 年份 + 链接）</text>
+    <rect x="450" y="290" width="12" height="12" rx="2" fill="#EEEDFE" stroke="#534AB7" stroke-width="0.5"/>
+    <text x="468" y="300">笔记补充（铺垫 / 类比）</text>
+  </g>
+  <text x="18" y="326" font-size="10" fill="#5F5E5A">PPT 覆盖全流程；评测指标推导、失败模式的工程对策、投影/量化细节由扩展来源与笔记补充给出。</text>
+</svg>

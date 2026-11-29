@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1120 600" width="1120" height="600">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <!-- 标题 -->
+  <text x="40" y="62" font-size="30" font-weight="bold" fill="#111827">分块：同一段文本，三种切法</text>
+
+  <!-- 顶部灰框：评分说明（project milestone 指课程项目的阶段性提交物，与 final report 并列） -->
+  <rect x="40" y="95" width="1040" height="96" rx="10" fill="#f3f4f6"/>
+  <text x="62" y="135" font-size="16" fill="#1f2937">评分。项目阶段成果在第 6 周星期四 11:59pm 截止。延期天数（late days）不可用于项目阶段成果。</text>
+  <text x="62" y="165" font-size="16" fill="#1f2937">最终报告在第 10 周截止。</text>
+
+  <!-- 三列标题 -->
+  <text x="40" y="244" font-size="18" font-weight="bold" fill="#111827">固定大小分块（50 token）</text>
+  <text x="393" y="244" font-size="18" font-weight="bold" fill="#111827">固定大小分块 + 重叠（overlap）</text>
+  <text x="746" y="244" font-size="18" font-weight="bold" fill="#111827">按结构切分（按标题）</text>
+
+  <!-- 列 1：固定大小分块 -->
+  <rect x="40" y="262" width="334" height="76" rx="9" fill="#ffffff" stroke="#d6d3d1" stroke-width="1.6"/>
+  <text x="58" y="303" font-size="15" fill="#1f2937">… 项目阶段成果在第 6 周星期四到期</text>
+  <rect x="40" y="352" width="334" height="76" rx="9" fill="#ffffff" stroke="#d6d3d1" stroke-width="1.6"/>
+  <text x="58" y="393" font-size="15" fill="#1f2937">11:59pm。延期天数不可用于项目阶段成果 …</text>
+
+  <!-- 列 2：固定大小分块 + 重叠 -->
+  <rect x="393" y="262" width="334" height="76" rx="9" fill="#ffffff" stroke="#d6d3d1" stroke-width="1.6"/>
+  <text x="411" y="303" font-size="14" fill="#1f2937">… 项目阶段成果在第 6 周星期四 11:59pm 到期。</text>
+  <rect x="393" y="352" width="334" height="76" rx="9" fill="#ffffff" stroke="#d6d3d1" stroke-width="1.6"/>
+  <text x="411" y="393" font-size="14" fill="#1f2937">… 第 6 周星期四 11:59pm 到期。延期天数不可 …</text>
+
+  <!-- 列 3：按结构切分（标题式条目，用简称「阶段成果」） -->
+  <rect x="746" y="262" width="334" height="166" rx="9" fill="#ffffff" stroke="#d6d3d1" stroke-width="1.6"/>
+  <text x="764" y="300" font-size="14" fill="#1f2937">评分 — 阶段成果：第 6 周周四 11:59pm。</text>
+  <text x="764" y="330" font-size="14" fill="#1f2937">延期天数：不可用于阶段成果。</text>
+  <text x="764" y="360" font-size="14" fill="#1f2937">最终报告：第 10 周。</text>
+</svg>

@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 610" width="1200" height="610">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#888780"/>
+    </marker>
+  </defs>
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <text x="34" y="44" font-size="25" font-weight="bold" fill="#2C2C2A" font-family="PingFang SC, sans-serif">三种编码结构：交互发生在哪一步？</text>
+  <text x="34" y="70" font-size="13" fill="#5F5E5A" font-family="PingFang SC, sans-serif">文档侧能否离线预计算，决定它能不能扫全库；交互放在哪一步，决定它有多准。</text>
+
+  <!-- 三列卡片 -->
+  <rect x="30" y="88" width="360" height="492" rx="8" fill="#FBFAF7" stroke="#D6D3CD" stroke-width="1.2"/>
+  <rect x="420" y="88" width="360" height="492" rx="8" fill="#FBFAF7" stroke="#D6D3CD" stroke-width="1.2"/>
+  <rect x="810" y="88" width="360" height="492" rx="8" fill="#FBFAF7" stroke="#D6D3CD" stroke-width="1.2"/>
+
+  <rect x="30" y="88" width="360" height="40" rx="8" fill="#E6F1FB" stroke="none"/>
+  <rect x="420" y="88" width="360" height="40" rx="8" fill="#EEEDFE" stroke="none"/>
+  <rect x="810" y="88" width="360" height="40" rx="8" fill="#E8F5EF" stroke="none"/>
+  <text x="210" y="115" font-size="16" font-weight="bold" fill="#0C447C" text-anchor="middle" font-family="PingFang SC, sans-serif">Bi-encoder (DPR)</text>
+  <text x="600" y="115" font-size="16" font-weight="bold" fill="#3C3489" text-anchor="middle" font-family="PingFang SC, sans-serif">Cross-encoder (BERT)</text>
+  <text x="990" y="115" font-size="16" font-weight="bold" fill="#04342C" text-anchor="middle" font-family="PingFang SC, sans-serif">ColBERT (Late Interaction)</text>
+
+  <!-- 列 A：Bi-encoder -->
+  <g font-family="PingFang SC, sans-serif">
+    <rect x="54" y="158" width="92" height="34" rx="6" fill="#EEEDFE" stroke="#534AB7" stroke-width="1.2"/>
+    <text x="100" y="180" font-size="13" fill="#3C3489" text-anchor="middle">Query</text>
+    <line x1="146" y1="175" x2="176" y2="175" stroke="#888780" stroke-width="1.3" marker-end="url(#arrow)"/>
+    <rect x="180" y="158" width="104" height="34" rx="6" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+    <text x="232" y="180" font-size="12" fill="#2C2C2A" text-anchor="middle">Encoder<tspan baseline-shift="sub" font-size="9">Q</tspan></text>
+    <line x1="284" y1="175" x2="310" y2="175" stroke="#888780" stroke-width="1.3" marker-end="url(#arrow)"/>
+    <rect x="314" y="158" width="52" height="34" rx="6" fill="#EEEDFE" stroke="#534AB7" stroke-width="1.2"/>
+    <text x="340" y="180" font-size="14" font-weight="bold" fill="#3C3489" text-anchor="middle">q</text>
+
+    <rect x="54" y="228" width="92" height="34" rx="6" fill="#E8F5EF" stroke="#1D9E75" stroke-width="1.2"/>
+    <text x="100" y="250" font-size="13" fill="#04342C" text-anchor="middle">Document</text>
+    <line x1="146" y1="245" x2="176" y2="245" stroke="#888780" stroke-width="1.3" marker-end="url(#arrow)"/>
+    <rect x="180" y="228" width="104" height="34" rx="6" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+    <text x="232" y="250" font-size="12" fill="#2C2C2A" text-anchor="middle">Encoder<tspan baseline-shift="sub" font-size="9">D</tspan></text>
+    <line x1="284" y1="245" x2="310" y2="245" stroke="#888780" stroke-width="1.3" marker-end="url(#arrow)"/>
+    <rect x="314" y="228" width="52" height="34" rx="6" fill="#E8F5EF" stroke="#1D9E75" stroke-width="1.2"/>
+    <text x="340" y="250" font-size="14" font-weight="bold" fill="#04342C" text-anchor="middle">d</text>
+    <text x="340" y="278" font-size="10.5" fill="#5F5E5A" text-anchor="middle">Offline</text>
+
+    <line x1="340" y1="192" x2="210" y2="320" stroke="#888780" stroke-width="1.3" marker-end="url(#arrow)"/>
+    <line x1="340" y1="262" x2="216" y2="320" stroke="#888780" stroke-width="1.3" marker-end="url(#arrow)"/>
+    <rect x="110" y="322" width="200" height="40" rx="6" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
+    <text x="210" y="348" font-size="14" font-weight="bold" fill="#2C2C2A" text-anchor="middle">Score = q · d</text>
+    <text x="210" y="390" font-size="12.5" fill="#5F5E5A" text-anchor="middle">两侧压成单向量，交互只剩一次内积</text>
+  </g>
+
+  <!-- 列 B：Cross-encoder -->
+  <g font-family="PingFang SC, sans-serif">
+    <rect x="444" y="158" width="312" height="42" rx="6" fill="#EEEDFE" stroke="#534AB7" stroke-width="1.2"/>
+    <text x="600" y="185" font-size="14" fill="#3C3489" text-anchor="middle">[ Query ; Document ]</text>
+    <line x1="600" y1="200" x2="600" y2="228" stroke="#888780" stroke-width="1.3" marker-end="url(#arrow)"/>
+    <rect x="444" y="232" width="312" height="46" rx="6" fill="#F1EFE8" stroke="#534AB7" stroke-width="1.3"/>
+    <text x="600" y="260" font-size="13" font-weight="bold" fill="#2C2C2A" text-anchor="middle">Encoder: full attention across both</text>
+    <line x1="600" y1="278" x2="600" y2="310" stroke="#888780" stroke-width="1.3" marker-end="url(#arrow)"/>
+    <rect x="535" y="314" width="130" height="40" rx="6" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
+    <text x="600" y="340" font-size="14" font-weight="bold" fill="#2C2C2A" text-anchor="middle">Score</text>
+    <text x="600" y="390" font-size="12.5" fill="#A32D2D" text-anchor="middle">每层都跨两侧交互，文档侧无法预计算</text>
+  </g>
+
+  <!-- 列 C：ColBERT -->
+  <g font-family="PingFang SC, sans-serif">
+    <rect x="834" y="158" width="76" height="32" rx="6" fill="#EEEDFE" stroke="#534AB7" stroke-width="1.2"/>
+    <text x="872" y="179" font-size="12" fill="#3C3489" text-anchor="middle">Query</text>
+    <line x1="910" y1="174" x2="928" y2="174" stroke="#888780" stroke-width="1.3" marker-end="url(#arrow)"/>
+    <rect x="932" y="158" width="58" height="32" rx="6" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+    <text x="961" y="179" font-size="12" fill="#2C2C2A" text-anchor="middle">f<tspan baseline-shift="sub" font-size="9">Q</tspan></text>
+    <rect x="1002" y="158" width="22" height="32" rx="4" fill="#EEEDFE" stroke="#534AB7" stroke-width="1.1"/>
+    <rect x="1028" y="158" width="22" height="32" rx="4" fill="#EEEDFE" stroke="#534AB7" stroke-width="1.1"/>
+    <rect x="1054" y="158" width="22" height="32" rx="4" fill="#EEEDFE" stroke="#534AB7" stroke-width="1.1"/>
+    <text x="1088" y="179" font-size="11" fill="#5F5E5A">…</text>
+
+    <rect x="834" y="228" width="76" height="32" rx="6" fill="#E8F5EF" stroke="#1D9E75" stroke-width="1.2"/>
+    <text x="872" y="249" font-size="12" fill="#04342C" text-anchor="middle">Document</text>
+    <line x1="910" y1="244" x2="928" y2="244" stroke="#888780" stroke-width="1.3" marker-end="url(#arrow)"/>
+    <rect x="932" y="228" width="58" height="32" rx="6" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+    <text x="961" y="249" font-size="12" fill="#2C2C2A" text-anchor="middle">f<tspan baseline-shift="sub" font-size="9">D</tspan></text>
+    <rect x="1002" y="228" width="22" height="32" rx="4" fill="#E8F5EF" stroke="#1D9E75" stroke-width="1.1"/>
+    <rect x="1028" y="228" width="22" height="32" rx="4" fill="#E8F5EF" stroke="#1D9E75" stroke-width="1.1"/>
+    <rect x="1054" y="228" width="22" height="32" rx="4" fill="#E8F5EF" stroke="#1D9E75" stroke-width="1.1"/>
+    <text x="1088" y="249" font-size="11" fill="#5F5E5A">…</text>
+    <text x="1044" y="276" font-size="10.5" fill="#5F5E5A" text-anchor="middle">Offline Indexing</text>
+
+    <line x1="1013" y1="190" x2="970" y2="312" stroke="#888780" stroke-width="1.2"/>
+    <line x1="1039" y1="260" x2="990" y2="312" stroke="#888780" stroke-width="1.2"/>
+    <rect x="896" y="314" width="106" height="40" rx="6" fill="#FFFFFF" stroke="#1D9E75" stroke-width="1.3"/>
+    <text x="949" y="340" font-size="13" font-weight="bold" fill="#04342C" text-anchor="middle">MaxSim → Σ</text>
+    <line x1="1002" y1="334" x2="1024" y2="334" stroke="#888780" stroke-width="1.3" marker-end="url(#arrow)"/>
+    <rect x="1028" y="314" width="94" height="40" rx="6" fill="#FFFFFF" stroke="#888780" stroke-width="1.3"/>
+    <text x="1075" y="340" font-size="14" font-weight="bold" fill="#2C2C2A" text-anchor="middle">Score</text>
+    <text x="990" y="390" font-size="12.5" fill="#5F5E5A" text-anchor="middle">每个 token 一个向量，打分时才取 MaxSim</text>
+  </g>
+
+  <!-- 每列底部比较 -->
+  <line x1="52" y1="412" x2="368" y2="412" stroke="#D6D3CD" stroke-width="1"/>
+  <line x1="442" y1="412" x2="758" y2="412" stroke="#D6D3CD" stroke-width="1"/>
+  <line x1="832" y1="412" x2="1148" y2="412" stroke="#D6D3CD" stroke-width="1"/>
+  <g font-size="12.5" font-family="PingFang SC, sans-serif" fill="#2C2C2A">
+    <text x="54" y="442">文档侧可离线预计算：可</text>
+    <text x="54" y="472">交互位置：编码后一次内积</text>
+    <text x="54" y="502">查询延迟量级：数十 ms</text>
+
+    <text x="444" y="442">文档侧可离线预计算：否</text>
+    <text x="444" y="472">交互位置：模型每一层</text>
+    <text x="444" y="502">查询延迟量级：每千段 10,700 ms</text>
+
+    <text x="834" y="442">文档侧可离线预计算：可</text>
+    <text x="834" y="472">交互位置：打分时 MaxSim</text>
+    <text x="834" y="502">查询延迟量级：458 ms 端到端</text>
+  </g>
+  <g font-size="12" font-family="PingFang SC, sans-serif" fill="#5F5E5A">
+    <text x="54" y="545">能扫全库，代价是细粒度证据被压掉</text>
+    <text x="444" y="545">最准，但只能重排几十条候选</text>
+    <text x="834" y="545">折中：token 级证据 + 可预计算</text>
+  </g>
+</svg>

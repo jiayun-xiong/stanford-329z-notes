@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 620" width="1200" height="620">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+
+  <!-- 标题 -->
+  <text x="40" y="58" font-size="30" font-weight="bold" fill="#111827">RAG 的失败模式</text>
+
+  <!-- 卡片 1：Retrieval-side -->
+  <rect x="40" y="100" width="350" height="470" rx="28" fill="#dbeafe"/>
+  <rect x="60" y="126" width="188" height="36" rx="3" fill="#fde047"/>
+  <text x="70" y="152" font-size="18" font-weight="bold" fill="#111827">Retrieval-side</text>
+  <!-- 放大镜 + 心电图标 -->
+  <circle cx="340" cy="144" r="20" fill="none" stroke="#6b7280" stroke-width="3"/>
+  <line x1="354" y1="158" x2="368" y2="172" stroke="#6b7280" stroke-width="5"/>
+  <polyline points="326,144 332,144 336,136 342,152 347,144 354,144" fill="none" stroke="#6b7280" stroke-width="2"/>
+  <text x="60" y="220" font-size="20" font-weight="bold" fill="#111827">Recall ceiling</text>
+  <text x="60" y="250" font-size="15" fill="#1f2937">缺失证据限制了 agent</text>
+  <text x="60" y="320" font-size="20" font-weight="bold" fill="#111827">Stale index</text>
+  <text x="60" y="350" font-size="15" fill="#1f2937">向量未更新</text>
+  <text x="60" y="420" font-size="20" font-weight="bold" fill="#111827">Permission leak</text>
+  <text x="60" y="450" font-size="15" fill="#1f2937">使用了无权访问的内容</text>
+
+  <!-- 卡片 2：Reader-side -->
+  <rect x="420" y="100" width="350" height="470" rx="28" fill="#ffedd5"/>
+  <rect x="440" y="126" width="160" height="36" rx="3" fill="#fde047"/>
+  <text x="450" y="152" font-size="18" font-weight="bold" fill="#111827">Reader-side</text>
+  <!-- 书本图标 -->
+  <rect x="698" y="128" width="12" height="36" rx="2" fill="#6b7280"/>
+  <rect x="714" y="128" width="28" height="36" rx="2" fill="#6b7280"/>
+  <line x1="722" y1="138" x2="734" y2="138" stroke="#ffedd5" stroke-width="2"/>
+  <line x1="722" y1="146" x2="734" y2="146" stroke="#ffedd5" stroke-width="2"/>
+  <text x="440" y="220" font-size="20" font-weight="bold" fill="#111827">Lost in the middle</text>
+  <text x="440" y="250" font-size="15" fill="#1f2937">位置偏差</text>
+  <text x="440" y="320" font-size="20" font-weight="bold" fill="#111827">Distraction</text>
+  <text x="440" y="350" font-size="15" fill="#1f2937">相似但无关的内容</text>
+  <text x="440" y="420" font-size="20" font-weight="bold" fill="#111827">Evidence conflict</text>
+  <text x="440" y="450" font-size="15" fill="#1f2937">来源或知识冲突</text>
+
+  <!-- 卡片 3：Loop-side -->
+  <rect x="800" y="100" width="360" height="470" rx="28" fill="#dcfce7"/>
+  <rect x="820" y="126" width="140" height="36" rx="3" fill="#fde047"/>
+  <text x="830" y="152" font-size="18" font-weight="bold" fill="#111827">Loop-side</text>
+  <!-- 循环箭头图标 -->
+  <g fill="none" stroke="#6b7280" stroke-width="4">
+    <path d="M 1080 126 A 20 20 0 0 1 1116 140"/>
+    <path d="M 1116 140 L 1116 130 M 1116 140 L 1106 140"/>
+    <path d="M 1116 162 A 20 20 0 0 1 1080 148"/>
+    <path d="M 1080 148 L 1080 158 M 1080 148 L 1090 148"/>
+  </g>
+  <text x="820" y="220" font-size="20" font-weight="bold" fill="#111827">Compounding error</text>
+  <text x="820" y="250" font-size="15" fill="#1f2937">早期错误影响后续决策</text>
+  <text x="820" y="320" font-size="20" font-weight="bold" fill="#111827">No stopping rule</text>
+  <text x="820" y="350" font-size="15" fill="#1f2937">缺少明确的结束条件</text>
+  <text x="820" y="420" font-size="20" font-weight="bold" fill="#111827">Prompt injection</text>
+  <text x="820" y="450" font-size="15" fill="#1f2937">检索到的文本操纵 agent</text>
+</svg>

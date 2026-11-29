@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 640" width="1200" height="640">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <rect x="30" y="86" width="1140" height="52" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="1.2"/>
+  <rect x="30" y="154" width="555" height="98" rx="8" fill="#F7FBF9" stroke="#1D9E75" stroke-width="1.2"/>
+  <rect x="615" y="154" width="555" height="98" rx="8" fill="#FBFAF7" stroke="#D6D3CD" stroke-width="1.2"/>
+  <rect x="30" y="290" width="555" height="300" rx="8" fill="#FBFAF7" stroke="#D6D3CD" stroke-width="1.2"/>
+  <rect x="615" y="290" width="555" height="300" rx="8" fill="#FBFAF7" stroke="#D6D3CD" stroke-width="1.2"/>
+  <rect x="30" y="290" width="555" height="40" rx="8" fill="#E6F1FB" stroke="none"/>
+  <rect x="615" y="290" width="555" height="40" rx="8" fill="#EEEDFE" stroke="none"/>
+
+  <g font-family="PingFang SC, sans-serif">
+    <text x="34" y="42" font-size="24" font-weight="bold" fill="#2C2C2A">另一类失败：答案没进短名单</text>
+    <text x="34" y="68" font-size="13" fill="#5F5E5A">图 9 是名单内排错；这里换个问法，真答案落在粗排第 68 位。两栏比的不是精度，是能读多少候选。</text>
+
+    <text x="54" y="119" font-size="17" font-weight="bold" fill="#3C3489">换一个问法：受潮后忘了拍照，还能换货吗？</text>
+    <text x="1146" y="119" font-size="12.5" fill="#534AB7" text-anchor="end">粗排给了一份上千条的候选名单</text>
+
+    <text x="50" y="180" font-size="13" font-weight="bold" fill="#04342C">粗排第 68 位 · 段落 C · 真的回答了</text>
+    <text x="50" y="208" font-size="13.5" fill="#2C2C2A">补拍凭证：未在 24 小时内上传照片的，</text>
+    <text x="50" y="234" font-size="13.5" fill="#2C2C2A">可凭物流签收记录与开箱视频申诉换货。</text>
+
+    <text x="635" y="180" font-size="13" font-weight="bold" fill="#5F5E5A">粗排第 1 位 · 段落 B · 只沾主题</text>
+    <text x="635" y="208" font-size="13.5" fill="#2C2C2A">退换货政策总览：7 天无理由、质量问题、</text>
+    <text x="635" y="234" font-size="13.5" fill="#5F5E5A">运费规则……（没写忘拍照怎么办）</text>
+
+    <text x="307" y="316" font-size="15" font-weight="bold" fill="#0C447C" text-anchor="middle">All-to-all interaction（Cross-encoder）</text>
+    <text x="892" y="316" font-size="16" font-weight="bold" fill="#3C3489" text-anchor="middle">Late Interaction（ColBERT）</text>
+
+    <text x="54" y="356" font-size="12.5" fill="#5F5E5A">文档侧无法提前算：每个候选都要把问题与段落现跑一次</text>
+    <text x="54" y="388" font-size="13.5" fill="#2C2C2A">每千段 10,700ms / 97T FLOPs</text>
+    <text x="54" y="416" font-size="13.5" fill="#2C2C2A">⇒ 工程上只精排 top-50</text>
+    <text x="54" y="444" font-size="12.5" fill="#0C447C">强项：短名单里最准（Accuracy on a shortlist）</text>
+
+    <text x="639" y="356" font-size="12.5" fill="#5F5E5A">编码时两侧互不看见 ⇒ 每个 token 向量可提前存好（Offline Indexing）</text>
+    <text x="639" y="388" font-size="13.5" fill="#2C2C2A">「忘了拍照」</text>
+    <text x="790" y="388" font-size="13.5" fill="#888780">↔</text>
+    <text x="830" y="388" font-size="13.5" fill="#2C2C2A">「未上传照片」</text>
+    <text x="1128" y="388" font-size="14" fill="#1D9E75" text-anchor="end">✓</text>
+    <text x="639" y="416" font-size="13.5" fill="#2C2C2A">「还能换」</text>
+    <text x="790" y="416" font-size="13.5" fill="#888780">↔</text>
+    <text x="830" y="416" font-size="13.5" fill="#2C2C2A">「申诉换货」</text>
+    <text x="1128" y="416" font-size="14" fill="#1D9E75" text-anchor="end">✓</text>
+    <text x="639" y="444" font-size="13.5" fill="#2C2C2A">「凭什么」</text>
+    <text x="790" y="444" font-size="13.5" fill="#888780">↔</text>
+    <text x="830" y="444" font-size="13.5" fill="#2C2C2A">「物流签收记录」</text>
+    <text x="1128" y="444" font-size="14" fill="#1D9E75" text-anchor="end">✓</text>
+    <text x="639" y="472" font-size="12.5" fill="#5F5E5A">打分时才配对：MaxSim → Σ；端到端 458ms</text>
+
+    <rect x="54" y="490" width="160" height="34" rx="6" fill="#E6F1FB" stroke="#D6D3CD" stroke-width="1"/>
+    <text x="134" y="512" font-size="12.5" fill="#0C447C" text-anchor="middle">精排范围 top-50</text>
+    <rect x="222" y="490" width="160" height="34" rx="6" fill="#FFFFFF" stroke="#D6D3CD" stroke-width="1"/>
+    <text x="302" y="512" font-size="12.5" fill="#5F5E5A" text-anchor="middle">第 1 名　段落 B</text>
+    <rect x="390" y="490" width="171" height="34" rx="6" fill="#FDECEC" stroke="#A32D2D" stroke-width="1.2"/>
+    <text x="475" y="512" font-size="12.5" fill="#A32D2D" text-anchor="middle">第 68 位 C 未进入</text>
+    <text x="54" y="550" font-size="13" font-weight="bold" fill="#A32D2D">C 没进精排 → 生成模型只能拿 B 编答案</text>
+    <text x="54" y="574" font-size="12" fill="#5F5E5A">不是判错：短名单里它仍最准；缺的是上游召回</text>
+
+    <rect x="639" y="490" width="150" height="34" rx="6" fill="#E8F5EF" stroke="#1D9E75" stroke-width="1.2"/>
+    <text x="714" y="512" font-size="12.5" fill="#04342C" text-anchor="middle">1　段落 C</text>
+    <rect x="797" y="490" width="150" height="34" rx="6" fill="#FFFFFF" stroke="#D6D3CD" stroke-width="1"/>
+    <text x="872" y="512" font-size="12.5" fill="#5F5E5A" text-anchor="middle">2　段落 B</text>
+    <rect x="955" y="490" width="191" height="34" rx="6" fill="#FFFFFF" stroke="#D6D3CD" stroke-width="1"/>
+    <text x="1050" y="512" font-size="12.5" fill="#5F5E5A" text-anchor="middle">上千条也来得及</text>
+    <text x="639" y="550" font-size="13" font-weight="bold" fill="#04342C">第 68 位的 C 进 top-1 → 生成模型看得到</text>
+    <text x="639" y="574" font-size="12" fill="#5F5E5A">代价：索引按 token 膨胀；短名单精度略低</text>
+
+    <text x="600" y="620" font-size="13" fill="#2C2C2A" text-anchor="middle">变的不是准不准，而是能读多少候选：短名单精排 Cross-encoder 更准，大池召回 ColBERT 更宽——两者常串联</text>
+  </g>
+</svg>
