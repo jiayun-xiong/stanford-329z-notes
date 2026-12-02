@@ -32,7 +32,8 @@ Lecture01-Introduction-to-Agentic-Systems/
 | 01 | Introduction — What Are Agentic Systems? | [md](Lecture01-Introduction-to-Agentic-Systems/Lecture01-Introduction-to-Agentic-Systems.md) | [pdf](Lecture01-Introduction-to-Agentic-Systems/Lecture01-Introduction-to-Agentic-Systems.pdf) | [slides](Lecture01-Introduction-to-Agentic-Systems/Lecture01%EF%BC%9AIntroduction%20%E2%80%94%20What%20Are%20Agentic%20Systems%3F.pdf) | Agent 与 Workflow 的分界在控制流归谁；一条 Observe → Reason → Act 的循环，加上推理、记忆、工具、环境四块支撑，以及随之而来的可靠性、成本与安全账 |
 | 02 | LLMs for Builders | [md](Lecture02-LLMs-for-Builders/Lecture02-LLMs-for-Builders.md) | [pdf](Lecture02-LLMs-for-Builders/Lecture02-LLMs-for-Builders.pdf) | [slides](Lecture02-LLMs-for-Builders/Lecture02%EF%BC%9ALLMs%20for%20Builders.pdf) | 从「预测下一个 token」一路推出架构、训练、推理与上下文工程对 Agent 的限制 |
 | 03 | Retrieval-Augmented Generation (RAG) | [md](Lecture03-Retrieval-Augmented-Generation/Lecture03-Retrieval-Augmented-Generation.md) | [pdf](Lecture03-Retrieval-Augmented-Generation/Lecture03-Retrieval-Augmented-Generation.pdf) | [slides](Lecture03-Retrieval-Augmented-Generation/Lecture03%EF%BC%9ARetrieval-Augmented%20Generation%20%28RAG%29.pdf) | 把知识搬到外部索引，检索定上限、生成定下限，Agentic RAG 把检索决策也交给模型 |
-| 04–09 | Tool Use / Frameworks / Agent Design / Memory / Multi-Agent / Optimization | 待整理 | —— | —— | 后续按讲次陆续上传 |
+| 04 | Tool Use & Function Calling | [md](Lecture04-Tool-Use-and-Function-Calling/Lecture04-Tool-Use-and-Function-Calling.md) | [pdf](Lecture04-Tool-Use-and-Function-Calling/Lecture04-Tool-Use-and-Function-Calling.pdf) | [slides](Lecture04-Tool-Use-and-Function-Calling/Lecture04%EF%BC%9ATool%20Use%20%26%20Function%20Calling.pdf) | 工具调用把「猜答案」换成「写调用、外部程序返回确定结果」；训练进权重与运行时读 schema 两条路线可择一可并存，评测要看连续多次是否把状态改对 |
+| 05–09 | Frameworks / Agent Design / Memory / Multi-Agent / Optimization | 待整理 | —— | —— | 后续按讲次陆续上传 |
 
 ## 写作约定
 
