@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 548" width="1200" height="548">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#888780"/>
+    </marker>
+  </defs>
+  <g font-family="PingFang SC, sans-serif">
+    <text x="30" y="42" font-size="24" fill="#2C2C2A" text-anchor="start" font-weight="bold">三类失败，分属三个阶段</text>
+    <text x="30" y="68" font-size="13" fill="#5F5E5A" text-anchor="start" font-weight="normal">对策不在同一层：契约校验 / 状态机与退避 / 人工确认与多试次评测。</text>
+  <rect x="30" y="100" width="360" height="356" rx="8" fill="#FDECEC" stroke="#A32D2D" stroke-width="1.2"/>
+    <text x="210" y="130" font-size="16" fill="#A32D2D" text-anchor="middle" font-weight="bold">Single call</text>
+    <text x="210" y="152" font-size="12.5" fill="#5F5E5A" text-anchor="middle" font-weight="normal">一次调用就错</text>
+    <text x="50" y="182" font-size="12.5" fill="#A32D2D" text-anchor="start" font-weight="bold">失败长什么样</text>
+    <text x="50" y="208" font-size="12" fill="#2C2C2A" text-anchor="start" font-weight="normal">· 选错工具；不需要工具时硬调</text>
+    <text x="50" y="236" font-size="12" fill="#2C2C2A" text-anchor="start" font-weight="normal">· 编造字段、类型或单位错</text>
+    <text x="50" y="264" font-size="12" fill="#2C2C2A" text-anchor="start" font-weight="normal">· 调用一个不存在的 API</text>
+  <rect x="50" y="302" width="320" height="1" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+    <text x="50" y="328" font-size="12.5" fill="#A32D2D" text-anchor="start" font-weight="bold">对策</text>
+    <text x="50" y="354" font-size="12" fill="#2C2C2A" text-anchor="start" font-weight="normal">→ JSON Schema 校验必填与类型</text>
+    <text x="50" y="382" font-size="12" fill="#2C2C2A" text-anchor="start" font-weight="normal">→ 工具清单限定可选范围</text>
+    <text x="50" y="410" font-size="12" fill="#2C2C2A" text-anchor="start" font-weight="normal">→ 给模型「拒绝调用」这个选项</text>
+  <rect x="420" y="100" width="360" height="356" rx="8" fill="#FFF4E6" stroke="#C77B26" stroke-width="1.2"/>
+    <text x="600" y="130" font-size="16" fill="#8A5415" text-anchor="middle" font-weight="bold">Multi-step chain</text>
+    <text x="600" y="152" font-size="12.5" fill="#5F5E5A" text-anchor="middle" font-weight="normal">顺序与恢复错</text>
+    <text x="440" y="182" font-size="12.5" fill="#8A5415" text-anchor="start" font-weight="bold">失败长什么样</text>
+    <text x="440" y="208" font-size="12" fill="#2C2C2A" text-anchor="start" font-weight="normal">· 跳过前置调用、调用顺序错</text>
+    <text x="440" y="236" font-size="12" fill="#2C2C2A" text-anchor="start" font-weight="normal">· 失败后原地重复同一调用</text>
+    <text x="440" y="264" font-size="12" fill="#2C2C2A" text-anchor="start" font-weight="normal">· 中间结果没回填就继续</text>
+  <rect x="440" y="302" width="320" height="1" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+    <text x="440" y="328" font-size="12.5" fill="#8A5415" text-anchor="start" font-weight="bold">对策</text>
+    <text x="440" y="354" font-size="12" fill="#2C2C2A" text-anchor="start" font-weight="normal">→ 显式状态机与依赖检查</text>
+    <text x="440" y="382" font-size="12" fill="#2C2C2A" text-anchor="start" font-weight="normal">→ 指数退避，失败换策略</text>
+    <text x="440" y="410" font-size="12" fill="#2C2C2A" text-anchor="start" font-weight="normal">→ 每步结果先回填再决策</text>
+  <rect x="810" y="100" width="360" height="356" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="1.2"/>
+    <text x="990" y="130" font-size="16" fill="#3C3489" text-anchor="middle" font-weight="bold">Conversation</text>
+    <text x="990" y="152" font-size="12.5" fill="#5F5E5A" text-anchor="middle" font-weight="normal">交互与稳定性错</text>
+    <text x="830" y="182" font-size="12.5" fill="#3C3489" text-anchor="start" font-weight="bold">失败长什么样</text>
+    <text x="830" y="208" font-size="12" fill="#2C2C2A" text-anchor="start" font-weight="normal">· 违反 policy 擅自行动</text>
+    <text x="830" y="236" font-size="12" fill="#2C2C2A" text-anchor="start" font-weight="normal">· 该问用户却自己假设</text>
+    <text x="830" y="264" font-size="12" fill="#2C2C2A" text-anchor="start" font-weight="normal">· pass^k 掉下来：这次过、下次挂</text>
+  <rect x="830" y="302" width="320" height="1" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
+    <text x="830" y="328" font-size="12.5" fill="#3C3489" text-anchor="start" font-weight="bold">对策</text>
+    <text x="830" y="354" font-size="12" fill="#2C2C2A" text-anchor="start" font-weight="normal">→ human-in-the-loop 确认写操作</text>
+    <text x="830" y="382" font-size="12" fill="#2C2C2A" text-anchor="start" font-weight="normal">→ 策略校验 + 该问就问</text>
+    <text x="830" y="410" font-size="12" fill="#2C2C2A" text-anchor="start" font-weight="normal">→ 用 pass^k 做多试次评测</text>
+  <rect x="30" y="478" width="1140" height="52" rx="8" fill="#E8F5EF" stroke="#1D9E75" stroke-width="1.2"/>
+    <text x="50" y="500" font-size="14" fill="#04342C" text-anchor="start" font-weight="bold">跨三类的安全边界：工具返回的内容也是不可信输入</text>
+    <text x="50" y="522" font-size="12" fill="#2C2C2A" text-anchor="start" font-weight="normal">提示注入可经结果回填改变下一步决策 → 写操作二次确认，工具注解按规范视为不可信，观测日志留全</text>
+  </g>
+</svg>

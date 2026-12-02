@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 490" width="1200" height="490">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#888780"/>
+    </marker>
+  </defs>
+  <g font-family="PingFang SC, sans-serif">
+    <text x="30" y="42" font-size="24" fill="#2C2C2A" text-anchor="start" font-weight="bold">pass^k 与 pass@k：k 增大时分岔</text>
+    <text x="30" y="68" font-size="13" fill="#5F5E5A" text-anchor="start" font-weight="normal">曲线按正文手算例 n = 10、c = 8 由公式逐点算出（教学演示值，非课件实测）。</text>
+  <line x1="90" y1="400" x2="770" y2="400" stroke="#888780" stroke-width="1.2" marker-end="url(#ar)"/>
+  <line x1="90" y1="400" x2="90" y2="104" stroke="#888780" stroke-width="1.2" marker-end="url(#ar)"/>
+    <text x="84" y="118" font-size="11" fill="#5F5E5A" text-anchor="end" font-weight="normal">1.0</text>
+    <text x="84" y="258" font-size="11" fill="#5F5E5A" text-anchor="end" font-weight="normal">0.5</text>
+    <text x="84" y="404" font-size="11" fill="#5F5E5A" text-anchor="end" font-weight="normal">0</text>
+    <text x="78" y="94" font-size="11.5" fill="#5F5E5A" text-anchor="end" font-weight="normal">概率</text>
+    <text x="90.0" y="418" font-size="11" fill="#5F5E5A" text-anchor="middle" font-weight="normal">1</text>
+    <text x="185.7" y="418" font-size="11" fill="#5F5E5A" text-anchor="middle" font-weight="normal">2</text>
+    <text x="281.4" y="418" font-size="11" fill="#5F5E5A" text-anchor="middle" font-weight="normal">3</text>
+    <text x="377.1" y="418" font-size="11" fill="#5F5E5A" text-anchor="middle" font-weight="normal">4</text>
+    <text x="472.8" y="418" font-size="11" fill="#5F5E5A" text-anchor="middle" font-weight="normal">5</text>
+    <text x="568.5" y="418" font-size="11" fill="#5F5E5A" text-anchor="middle" font-weight="normal">6</text>
+    <text x="664.2" y="418" font-size="11" fill="#5F5E5A" text-anchor="middle" font-weight="normal">7</text>
+    <text x="759.9" y="418" font-size="11" fill="#5F5E5A" text-anchor="middle" font-weight="normal">8</text>
+    <text x="770" y="432" font-size="11.5" fill="#5F5E5A" text-anchor="end" font-weight="normal">k（一次检验抽几次试验）</text>
+  <polygon points="90,173 186,122 281,116 377,116 473,116 569,116 664,116 760,116 760,394 664,381 569,362 473,337 377,305 281,267 186,223 90,173" fill="#FFF4D6" opacity="0.85"/>
+  <polyline points="90,173 186,122 281,116 377,116 473,116 569,116 664,116 760,116" fill="none" stroke="#1D9E75" stroke-width="2.4"/>
+  <polyline points="90,173 186,223 281,267 377,305 473,337 569,362 664,381 760,394" fill="none" stroke="#A32D2D" stroke-width="2.4"/>
+    <text x="340" y="215" font-size="13" fill="#A32D2D" text-anchor="middle" font-weight="bold">可靠性缺口</text>
+    <text x="500" y="150" font-size="12.5" fill="#1D9E75" text-anchor="start" font-weight="normal">pass@k：至少一次成功</text>
+    <text x="110" y="292" font-size="12.5" fill="#A32D2D" text-anchor="start" font-weight="normal">pass^k：k 次全成功（红色曲线）</text>
+  <rect x="100" y="76" width="150" height="22" rx="4" fill="#FFFFFF" stroke="#D6D3CD" stroke-width="1"/>
+    <line x1="100" y1="98" x2="92" y2="168" stroke="#888780" stroke-width="1" stroke-dasharray="3 3"/>
+    <text x="175" y="92" font-size="10.5" fill="#2C2C2A" text-anchor="middle" font-weight="normal">k = 1 交于 c/n = 0.8</text>
+  <rect x="810" y="104" width="360" height="296" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+    <text x="830" y="134" font-size="15" fill="#2C2C2A" text-anchor="start" font-weight="bold">手算例（演示值）</text>
+    <text x="830" y="164" font-size="12.5" fill="#2C2C2A" text-anchor="start" font-weight="normal">n = 10 次独立试验，c = 8 次成功</text>
+  <rect x="830" y="180" width="320" height="40" rx="6" fill="#FFFFFF" stroke="#D6D3CD" stroke-width="1"/>
+    <text x="844" y="206" font-size="13" fill="#A32D2D" text-anchor="start" font-weight="normal">pass^2 = 28 / 45 ≈ 0.622</text>
+  <rect x="830" y="228" width="320" height="40" rx="6" fill="#FFFFFF" stroke="#D6D3CD" stroke-width="1"/>
+    <text x="844" y="254" font-size="13" fill="#1D9E75" text-anchor="start" font-weight="normal">pass@2 = 1 − 1 / 45 ≈ 0.978</text>
+    <text x="830" y="292" font-size="12.5" fill="#2C2C2A" text-anchor="start" font-weight="normal">「至少一次成功」几乎必然；</text>
+    <text x="830" y="314" font-size="12.5" fill="#2C2C2A" text-anchor="start" font-weight="normal">「两次都成功」只有六成。</text>
+    <text x="830" y="344" font-size="12.5" fill="#5F5E5A" text-anchor="start" font-weight="normal">工具会改数据库，用户要的是后者，</text>
+    <text x="830" y="366" font-size="12.5" fill="#5F5E5A" text-anchor="start" font-weight="normal">所以有副作用时看 pass^k。</text>
+    <text x="830" y="388" font-size="11.5" fill="#5F5E5A" text-anchor="start" font-weight="normal">k ≥ 3 时抽不出 3 个全失败试验，pass@k 恒为 1</text>
+    <text x="600" y="464" font-size="12.5" fill="#2C2C2A" text-anchor="middle" font-weight="normal">k = 1 时两者都等于平均成功率 c/n；越往后张开的缺口，就是「偶尔成功」与「稳定可靠」的差</text>
+  </g>
+</svg>

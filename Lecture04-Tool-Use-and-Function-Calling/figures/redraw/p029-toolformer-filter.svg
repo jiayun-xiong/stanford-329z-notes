@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 640" width="1200" height="640">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#888780"/>
+    </marker>
+  </defs>
+  <g font-family="PingFang SC, sans-serif">
+  <rect x="30" y="86" width="1140" height="52" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="1.2"/>
+  <rect x="30" y="290" width="555" height="300" rx="8" fill="#FBFAF7" stroke="#D6D3CD" stroke-width="1.2"/>
+  <rect x="615" y="290" width="555" height="300" rx="8" fill="#FBFAF7" stroke="#D6D3CD" stroke-width="1.2"/>
+  <rect x="30" y="290" width="555" height="40" rx="8" fill="#E6F1FB" stroke="none" stroke-width="0"/>
+  <rect x="615" y="290" width="555" height="40" rx="8" fill="#EEEDFE" stroke="none" stroke-width="0"/>
+  <rect x="30" y="154" width="555" height="98" rx="8" fill="#F7FBF9" stroke="#1D9E75" stroke-width="1.2"/>
+  <rect x="615" y="154" width="555" height="98" rx="8" fill="#FBFAF7" stroke="#D6D3CD" stroke-width="1.2"/>
+    <text x="34" y="42" font-size="24" fill="#2C2C2A" text-anchor="start" font-weight="bold">同一套过滤规则，两种调用</text>
+    <text x="34" y="68" font-size="13" fill="#5F5E5A" text-anchor="start" font-weight="normal">标签由模型自己生成：看这次调用的返回值有没有让后文更好预测。</text>
+    <text x="54" y="119" font-size="16" fill="#3C3489" text-anchor="start" font-weight="bold">保留规则：后文损失下降超过阈值才留下</text>
+    <text x="1146" y="119" font-size="12.5" fill="#534AB7" text-anchor="end" font-weight="normal">同一套规则，两种结果</text>
+    <text x="50" y="180" font-size="12.5" fill="#5F5E5A" text-anchor="start" font-weight="bold">片段一 · 后文：I asked what he likes about me.</text>
+    <text x="50" y="208" font-size="13" fill="#2C2C2A" text-anchor="start" font-weight="normal">The last time I was with [QA("Who was …")</text>
+    <text x="50" y="234" font-size="13" fill="#2C2C2A" text-anchor="start" font-weight="normal">→ The Last Time] him I asked …</text>
+    <text x="635" y="180" font-size="12.5" fill="#5F5E5A" text-anchor="start" font-weight="bold">片段二 · 后文：… 1.47 times hotter.</text>
+    <text x="635" y="208" font-size="13" fill="#2C2C2A" text-anchor="start" font-weight="normal">735 K rather than 735 K which is</text>
+    <text x="635" y="234" font-size="13" fill="#2C2C2A" text-anchor="start" font-weight="normal">[Calculator(735 / 499) → 1.47] 1.47 times</text>
+    <text x="307" y="316" font-size="16" fill="#0C447C" text-anchor="middle" font-weight="bold">无用调用：被丢弃</text>
+    <text x="892" y="316" font-size="16" fill="#3C3489" text-anchor="middle" font-weight="bold">有用调用：保留进训练集</text>
+    <text x="54" y="356" font-size="12.5" fill="#5F5E5A" text-anchor="start" font-weight="normal">返回值与后文无关，插入反而扰动预测</text>
+  <rect x="54" y="372" width="507" height="38" rx="6" fill="#FFFFFF" stroke="#D6D3CD" stroke-width="1"/>
+    <text x="68" y="397" font-size="13" fill="#2C2C2A" text-anchor="start" font-weight="normal">QA(…) → The Last Time</text>
+    <text x="547" y="397" font-size="12.5" fill="#888780" text-anchor="end" font-weight="normal">后文没用上</text>
+  <rect x="54" y="418" width="507" height="38" rx="6" fill="#FFFFFF" stroke="#D6D3CD" stroke-width="1"/>
+    <text x="68" y="443" font-size="13" fill="#2C2C2A" text-anchor="start" font-weight="normal">损失不降反升 → usefulness = −1.23</text>
+    <text x="547" y="443" font-size="12.5" fill="#A32D2D" text-anchor="end" font-weight="normal">低于阈值</text>
+    <text x="54" y="482" font-size="12.5" fill="#5F5E5A" text-anchor="start" font-weight="normal">过滤结果</text>
+  <rect x="54" y="490" width="240" height="34" rx="6" fill="#FDECEC" stroke="#A32D2D" stroke-width="1.2"/>
+    <text x="174" y="512" font-size="12.5" fill="#A32D2D" text-anchor="middle" font-weight="normal">丢弃：不进训练语料</text>
+  <rect x="302" y="490" width="259" height="34" rx="6" fill="#FFFFFF" stroke="#D6D3CD" stroke-width="1"/>
+    <text x="431" y="512" font-size="12.5" fill="#5F5E5A" text-anchor="middle" font-weight="normal">语法合法但帮不上忙</text>
+    <text x="54" y="550" font-size="13" fill="#A32D2D" text-anchor="start" font-weight="bold">没被保留 → 模型学不到这个调用位置</text>
+    <text x="54" y="574" font-size="12" fill="#5F5E5A" text-anchor="start" font-weight="normal">边界：只看「立刻改善后文」，备而不用的调用会被误删</text>
+    <text x="639" y="356" font-size="12.5" fill="#5F5E5A" text-anchor="start" font-weight="normal">返回值正好出现在后文里，损失明显下降</text>
+  <rect x="639" y="372" width="507" height="38" rx="6" fill="#FFFFFF" stroke="#D6D3CD" stroke-width="1"/>
+    <text x="653" y="397" font-size="13" fill="#2C2C2A" text-anchor="start" font-weight="normal">Calculator(735 / 499) → 1.47</text>
+    <text x="1132" y="397" font-size="12.5" fill="#1D9E75" text-anchor="end" font-weight="normal">后文用上了</text>
+  <rect x="639" y="418" width="507" height="38" rx="6" fill="#E8F5EF" stroke="#1D9E75" stroke-width="1.2"/>
+    <text x="653" y="443" font-size="13" fill="#04342C" text-anchor="start" font-weight="normal">损失下降 → usefulness = 1.59</text>
+    <text x="1132" y="443" font-size="12.5" fill="#1D9E75" text-anchor="end" font-weight="normal">超过阈值</text>
+    <text x="639" y="482" font-size="12.5" fill="#5F5E5A" text-anchor="start" font-weight="normal">过滤结果</text>
+  <rect x="639" y="490" width="240" height="34" rx="6" fill="#E8F5EF" stroke="#1D9E75" stroke-width="1.2"/>
+    <text x="759" y="512" font-size="12.5" fill="#04342C" text-anchor="middle" font-weight="normal">保留：写进训练语料</text>
+  <rect x="887" y="490" width="259" height="34" rx="6" fill="#FFFFFF" stroke="#D6D3CD" stroke-width="1"/>
+    <text x="1016" y="512" font-size="12.5" fill="#5F5E5A" text-anchor="middle" font-weight="normal">再微调 GPT-J 6B</text>
+    <text x="639" y="550" font-size="13" fill="#04342C" text-anchor="start" font-weight="bold">被保留 → 模型学会「这里该算一下」</text>
+    <text x="639" y="574" font-size="12" fill="#5F5E5A" text-anchor="start" font-weight="normal">同理 Calendar() 得 2.11，也超过阈值被保留</text>
+    <text x="600" y="620" font-size="13" fill="#2C2C2A" text-anchor="middle" font-weight="normal">判断从「这像不像一次工具调用」变成「后文因它更好预测了吗」</text>
+  </g>
+</svg>

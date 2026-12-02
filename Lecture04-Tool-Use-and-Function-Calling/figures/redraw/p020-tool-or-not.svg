@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 640" width="1200" height="640">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#888780"/>
+    </marker>
+  </defs>
+  <g font-family="PingFang SC, sans-serif">
+  <rect x="30" y="86" width="1140" height="52" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="1.2"/>
+  <rect x="30" y="290" width="555" height="300" rx="8" fill="#FBFAF7" stroke="#D6D3CD" stroke-width="1.2"/>
+  <rect x="615" y="290" width="555" height="300" rx="8" fill="#FBFAF7" stroke="#D6D3CD" stroke-width="1.2"/>
+  <rect x="30" y="290" width="555" height="40" rx="8" fill="#E6F1FB" stroke="none" stroke-width="0"/>
+  <rect x="615" y="290" width="555" height="40" rx="8" fill="#EEEDFE" stroke="none" stroke-width="0"/>
+  <rect x="30" y="154" width="555" height="98" rx="8" fill="#F7FBF9" stroke="#D6D3CD" stroke-width="1.2"/>
+  <rect x="615" y="154" width="555" height="98" rx="8" fill="#FBFAF7" stroke="#D6D3CD" stroke-width="1.2"/>
+    <text x="34" y="42" font-size="24" fill="#2C2C2A" text-anchor="start" font-weight="bold">同一个订单，两种执行者</text>
+    <text x="34" y="68" font-size="13" fill="#5F5E5A" text-anchor="start" font-weight="normal">数字一个靠逐 token 猜，一个由外部程序算；下游拿到的是完全不同的报价单。</text>
+    <text x="54" y="119" font-size="17" fill="#3C3489" text-anchor="start" font-weight="bold">班主任问：班里订教辅，每本 38 元 × 247 本，一共多少钱？</text>
+    <text x="1146" y="119" font-size="12.5" fill="#534AB7" text-anchor="end" font-weight="normal">下游：报价单 + 收款码，错一位就是真金白银</text>
+    <text x="50" y="180" font-size="13" fill="#5F5E5A" text-anchor="start" font-weight="bold">同一份订单（两栏共用）</text>
+    <text x="50" y="208" font-size="15" fill="#2C2C2A" text-anchor="start" font-weight="normal">单价 38 元 · 数量 247 本</text>
+    <text x="50" y="234" font-size="12.5" fill="#5F5E5A" text-anchor="start" font-weight="normal">拿这个数填报价单和收款码</text>
+    <text x="635" y="180" font-size="13" fill="#5F5E5A" text-anchor="start" font-weight="bold">可复核的真值（两栏共用）</text>
+    <text x="635" y="208" font-size="15" fill="#04342C" text-anchor="start" font-weight="normal">38 × 247 = 9,386 元</text>
+    <text x="635" y="234" font-size="12.5" fill="#5F5E5A" text-anchor="start" font-weight="normal">事先算好，用来核对两栏结果</text>
+    <text x="307" y="316" font-size="16" fill="#0C447C" text-anchor="middle" font-weight="bold">只有模型：直接生成答案</text>
+    <text x="892" y="316" font-size="16" fill="#3C3489" text-anchor="middle" font-weight="bold">模型 + calculator：写调用再回填</text>
+    <text x="54" y="356" font-size="12.5" fill="#5F5E5A" text-anchor="start" font-weight="normal">模型逐 token 猜一个「像样的数」，没有执行者</text>
+  <rect x="54" y="372" width="507" height="38" rx="6" fill="#FFFFFF" stroke="#D6D3CD" stroke-width="1"/>
+    <text x="68" y="397" font-size="13" fill="#2C2C2A" text-anchor="start" font-weight="normal">38 × 247 → 9,836</text>
+    <text x="547" y="397" font-size="12.5" fill="#888780" text-anchor="end" font-weight="normal">看着合理</text>
+  <rect x="54" y="418" width="507" height="38" rx="6" fill="#FFFFFF" stroke="#D6D3CD" stroke-width="1"/>
+    <text x="68" y="443" font-size="13" fill="#2C2C2A" text-anchor="start" font-weight="normal">报价单照抄：9,836 元</text>
+    <text x="547" y="443" font-size="12.5" fill="#888780" text-anchor="end" font-weight="normal">没人复核</text>
+    <text x="54" y="482" font-size="12.5" fill="#5F5E5A" text-anchor="start" font-weight="normal">下游拿到什么</text>
+  <rect x="54" y="490" width="160" height="34" rx="6" fill="#FDECEC" stroke="#A32D2D" stroke-width="1.2"/>
+    <text x="134" y="512" font-size="12.5" fill="#A32D2D" text-anchor="middle" font-weight="normal">家长实付 9,836</text>
+  <rect x="222" y="490" width="160" height="34" rx="6" fill="#FFFFFF" stroke="#D6D3CD" stroke-width="1"/>
+    <text x="302" y="512" font-size="12.5" fill="#5F5E5A" text-anchor="middle" font-weight="normal">应收 9,386</text>
+  <rect x="390" y="490" width="171" height="34" rx="6" fill="#FDECEC" stroke="#A32D2D" stroke-width="1.2"/>
+    <text x="475" y="512" font-size="12.5" fill="#A32D2D" text-anchor="middle" font-weight="normal">差额 +450 元</text>
+    <text x="54" y="550" font-size="13" fill="#A32D2D" text-anchor="start" font-weight="bold">多收 450 元 → 对账时才发现</text>
+    <text x="54" y="574" font-size="12" fill="#5F5E5A" text-anchor="start" font-weight="normal">生成过程没有可复核的执行者，错一位也不会被拦下</text>
+    <text x="639" y="356" font-size="12.5" fill="#5F5E5A" text-anchor="start" font-weight="normal">模型写 calculator 调用，宿主派发给外部程序</text>
+  <rect x="639" y="372" width="507" height="38" rx="6" fill="#FFFFFF" stroke="#D6D3CD" stroke-width="1"/>
+    <text x="653" y="397" font-size="13" fill="#2C2C2A" text-anchor="start" font-weight="normal">tool_call: calculator(38 × 247)</text>
+    <text x="1132" y="397" font-size="12.5" fill="#888780" text-anchor="end" font-weight="normal">模型只写调用</text>
+  <rect x="639" y="418" width="507" height="38" rx="6" fill="#E8F5EF" stroke="#1D9E75" stroke-width="1.2"/>
+    <text x="653" y="443" font-size="13" fill="#04342C" text-anchor="start" font-weight="normal">tool result: 9,386 → 回填上下文</text>
+    <text x="1132" y="443" font-size="12.5" fill="#1D9E75" text-anchor="end" font-weight="normal">程序执行</text>
+    <text x="639" y="482" font-size="12.5" fill="#5F5E5A" text-anchor="start" font-weight="normal">下游拿到什么</text>
+  <rect x="639" y="490" width="160" height="34" rx="6" fill="#E8F5EF" stroke="#1D9E75" stroke-width="1.2"/>
+    <text x="719" y="512" font-size="12.5" fill="#04342C" text-anchor="middle" font-weight="normal">家长实付 9,386</text>
+  <rect x="807" y="490" width="160" height="34" rx="6" fill="#E8F5EF" stroke="#1D9E75" stroke-width="1.2"/>
+    <text x="887" y="512" font-size="12.5" fill="#04342C" text-anchor="middle" font-weight="normal">应收 9,386</text>
+  <rect x="975" y="490" width="171" height="34" rx="6" fill="#E8F5EF" stroke="#1D9E75" stroke-width="1.2"/>
+    <text x="1060" y="512" font-size="12.5" fill="#04342C" text-anchor="middle" font-weight="normal">差额 0</text>
+    <text x="639" y="550" font-size="13" fill="#04342C" text-anchor="start" font-weight="bold">报价单正确 → 对账通过</text>
+    <text x="639" y="574" font-size="12" fill="#5F5E5A" text-anchor="start" font-weight="normal">代价：多一次调用往返；程序返回也可能失败或含脏数据</text>
+    <text x="600" y="620" font-size="13" fill="#2C2C2A" text-anchor="middle" font-weight="normal">判断从「猜一个像样的数」变成「拿到程序算出的确定值」</text>
+  </g>
+</svg>

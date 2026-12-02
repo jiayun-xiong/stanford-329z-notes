@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 588" width="1200" height="588">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#888780"/>
+    </marker>
+  </defs>
+  <g font-family="PingFang SC, sans-serif">
+    <text x="30" y="42" font-size="24" fill="#2C2C2A" text-anchor="start" font-weight="bold">两个最简单的工具调用示例</text>
+    <text x="30" y="68" font-size="13" fill="#5F5E5A" text-anchor="start" font-weight="normal">两栏只差「工具是什么」，共同点是：模型只写调用，值由外部程序返回。</text>
+  <rect x="30" y="96" width="555" height="392" rx="8" fill="#E6F1FB" stroke="#185FA5" stroke-width="1.2"/>
+    <text x="50" y="126" font-size="16" fill="#0C447C" text-anchor="start" font-weight="bold">示例 1　算术：确定性</text>
+  <rect x="50" y="146" width="515" height="46" rx="6" fill="#FFFFFF" stroke="#D6D3CD" stroke-width="1"/>
+    <text x="66" y="175" font-size="13" fill="#2C2C2A" text-anchor="start" font-weight="normal">用户：What is 17,423 × 892?</text>
+  <rect x="50" y="208" width="515" height="62" rx="6" fill="#FFFFFF" stroke="#185FA5" stroke-width="1.2"/>
+    <text x="66" y="234" font-size="12" fill="#5F5E5A" text-anchor="start" font-weight="normal">模型不直接答，而是写：</text>
+    <text x="66" y="257" font-size="14" fill="#0C447C" text-anchor="start" font-weight="bold">calculate(17423 × 892)</text>
+  <line x1="300" y1="274" x2="300" y2="302" stroke="#888780" stroke-width="1.4" marker-end="url(#ar)"/>
+    <text x="316" y="294" font-size="11.5" fill="#888780" text-anchor="start" font-weight="normal">call the tool</text>
+  <rect x="50" y="308" width="210" height="62" rx="6" fill="#EEEDFE" stroke="#534AB7" stroke-width="1.2"/>
+    <text x="155" y="336" font-size="13" fill="#3C3489" text-anchor="middle" font-weight="bold">calculator</text>
+    <text x="155" y="357" font-size="11.5" fill="#5F5E5A" text-anchor="middle" font-weight="normal">外部程序执行</text>
+  <rect x="280" y="308" width="285" height="62" rx="6" fill="#E8F5EF" stroke="#1D9E75" stroke-width="1.2"/>
+    <text x="422" y="336" font-size="16" fill="#04342C" text-anchor="middle" font-weight="bold">15,541,316</text>
+    <text x="422" y="357" font-size="11.5" fill="#5F5E5A" text-anchor="middle" font-weight="normal">return result → 回填答案</text>
+    <text x="50" y="404" font-size="12.5" fill="#2C2C2A" text-anchor="start" font-weight="normal">确定性来自计算器，不来自模型；</text>
+    <text x="50" y="428" font-size="12.5" fill="#2C2C2A" text-anchor="start" font-weight="normal">模型只负责把算式写对。</text>
+  <rect x="615" y="96" width="555" height="392" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="1.2"/>
+    <text x="635" y="126" font-size="16" fill="#3C3489" text-anchor="start" font-weight="bold">示例 2　天气：时效性</text>
+  <rect x="635" y="146" width="515" height="46" rx="6" fill="#FFFFFF" stroke="#D6D3CD" stroke-width="1"/>
+    <text x="651" y="175" font-size="13" fill="#2C2C2A" text-anchor="start" font-weight="normal">用户：How is the weather today?</text>
+  <rect x="635" y="208" width="515" height="62" rx="6" fill="#FFFFFF" stroke="#534AB7" stroke-width="1.2"/>
+    <text x="651" y="234" font-size="12" fill="#5F5E5A" text-anchor="start" font-weight="normal">模型把占位符写成一次调用：</text>
+    <text x="651" y="257" font-size="14" fill="#3C3489" text-anchor="start" font-weight="bold">check_weather()</text>
+  <line x1="885" y1="274" x2="885" y2="302" stroke="#888780" stroke-width="1.4" marker-end="url(#ar)"/>
+    <text x="901" y="294" font-size="11.5" fill="#888780" text-anchor="start" font-weight="normal">call remote server</text>
+  <rect x="635" y="308" width="210" height="62" rx="6" fill="#E6F1FB" stroke="#185FA5" stroke-width="1.2"/>
+    <text x="740" y="336" font-size="13" fill="#0C447C" text-anchor="middle" font-weight="bold">weather server</text>
+    <text x="740" y="357" font-size="11.5" fill="#5F5E5A" text-anchor="middle" font-weight="normal">实时状态在它那里</text>
+  <rect x="865" y="308" width="285" height="62" rx="6" fill="#E8F5EF" stroke="#1D9E75" stroke-width="1.2"/>
+    <text x="1007" y="336" font-size="14" fill="#04342C" text-anchor="middle" font-weight="bold">It is sunny today</text>
+    <text x="1007" y="357" font-size="11.5" fill="#5F5E5A" text-anchor="middle" font-weight="normal">return API output → replace</text>
+    <text x="635" y="404" font-size="12.5" fill="#2C2C2A" text-anchor="start" font-weight="normal">模型参数里没有今天的天气，</text>
+    <text x="635" y="428" font-size="12.5" fill="#2C2C2A" text-anchor="start" font-weight="normal">只能由外部服务把当前状态送回来。</text>
+  <rect x="30" y="508" width="1140" height="60" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+    <text x="50" y="536" font-size="13" fill="#2C2C2A" text-anchor="start" font-weight="bold">判断：这两栏都不是「模型更会答了」，而是「答案不再由模型生成」。</text>
+    <text x="50" y="558" font-size="12.5" fill="#5F5E5A" text-anchor="start" font-weight="normal">一个补确定性、一个补时效性，剩下的「够不到」要交给接口层（§3）。</text>
+  </g>
+</svg>

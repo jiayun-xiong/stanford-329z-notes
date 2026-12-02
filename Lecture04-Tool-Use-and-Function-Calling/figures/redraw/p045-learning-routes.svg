@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 556" width="1200" height="556">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#888780"/>
+    </marker>
+  </defs>
+  <g font-family="PingFang SC, sans-serif">
+    <text x="30" y="42" font-size="24" fill="#2C2C2A" text-anchor="start" font-weight="bold">四个方案，各改一个变量</text>
+    <text x="30" y="68" font-size="13" fill="#5F5E5A" text-anchor="start" font-weight="normal">共同卡点：工具集一大，每新增一个 API 就要为它重新构造标签并微调模型。</text>
+  <rect x="30" y="90" width="1140" height="52" rx="8" fill="#F1EFE8" stroke="#888780" stroke-width="1.2"/>
+    <text x="600" y="122" font-size="15" fill="#2C2C2A" text-anchor="middle" font-weight="bold">共同卡点：工具集变大 → 训练式方案要为每个新 API 重新构造标签并微调</text>
+  <rect x="30" y="170" width="272" height="158" rx="8" fill="#E6F1FB" stroke="#185FA5" stroke-width="1.2"/>
+    <text x="166" y="198" font-size="16" fill="#0C447C" text-anchor="middle" font-weight="bold">Toolformer</text>
+    <text x="166" y="224" font-size="13" fill="#0C447C" text-anchor="middle" font-weight="bold">改「何时调」</text>
+    <text x="166" y="254" font-size="11.5" fill="#2C2C2A" text-anchor="middle" font-weight="normal">loss filter 自动造</text>
+    <text x="166" y="274" font-size="11.5" fill="#2C2C2A" text-anchor="middle" font-weight="normal">标签</text>
+    <text x="166" y="310" font-size="11.5" fill="#5F5E5A" text-anchor="middle" font-weight="normal">5 tools · GPT-J 6B</text>
+  <rect x="322" y="170" width="272" height="158" rx="8" fill="#E6F1FB" stroke="#185FA5" stroke-width="1.2"/>
+    <text x="458" y="198" font-size="16" fill="#0C447C" text-anchor="middle" font-weight="bold">ToolkenGPT</text>
+    <text x="458" y="224" font-size="13" fill="#0C447C" text-anchor="middle" font-weight="bold">改「工具表示」</text>
+    <text x="458" y="254" font-size="11.5" fill="#2C2C2A" text-anchor="middle" font-weight="normal">每个工具学一个 toolken 向量</text>
+    <text x="458" y="274" font-size="11.5" fill="#2C2C2A" text-anchor="middle" font-weight="normal">语言模型主体冻结</text>
+    <text x="458" y="310" font-size="11.5" fill="#5F5E5A" text-anchor="middle" font-weight="normal">234 tools · in-context 补参数</text>
+  <rect x="614" y="170" width="272" height="158" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="1.2"/>
+    <text x="750" y="198" font-size="16" fill="#3C3489" text-anchor="middle" font-weight="bold">ToolLLM</text>
+    <text x="750" y="224" font-size="13" fill="#3C3489" text-anchor="middle" font-weight="bold">改「数据与组合」</text>
+    <text x="750" y="254" font-size="11.5" fill="#2C2C2A" text-anchor="middle" font-weight="normal">16k 真实 API 的</text>
+    <text x="750" y="274" font-size="11.5" fill="#2C2C2A" text-anchor="middle" font-weight="normal">多工具组合解题路径</text>
+    <text x="750" y="310" font-size="11.5" fill="#5F5E5A" text-anchor="middle" font-weight="normal">ToolEval · neural retriever</text>
+  <rect x="906" y="170" width="272" height="158" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="1.2"/>
+    <text x="1042" y="198" font-size="16" fill="#3C3489" text-anchor="middle" font-weight="bold">Gorilla</text>
+    <text x="1042" y="224" font-size="13" fill="#3C3489" text-anchor="middle" font-weight="bold">改「抗噪声与幻觉」</text>
+    <text x="1042" y="254" font-size="11.5" fill="#2C2C2A" text-anchor="middle" font-weight="normal">RAT 抗低质检索</text>
+    <text x="1042" y="274" font-size="11.5" fill="#2C2C2A" text-anchor="middle" font-weight="normal">AST 判幻觉</text>
+    <text x="1042" y="310" font-size="11.5" fill="#5F5E5A" text-anchor="middle" font-weight="normal">1.6k APIs · self-instruct</text>
+  <rect x="30" y="366" width="555" height="128" rx="8" fill="#E6F1FB" stroke="#185FA5" stroke-width="1.2"/>
+    <text x="50" y="394" font-size="16" fill="#0C447C" text-anchor="start" font-weight="bold">路线 A · 训练进权重</text>
+    <text x="50" y="420" font-size="12.5" fill="#2C2C2A" text-anchor="start" font-weight="normal">更优条件：工具集固定、离线、延迟预算紧、模型可控</text>
+    <text x="50" y="444" font-size="12.5" fill="#2C2C2A" text-anchor="start" font-weight="normal">代价：每新增 API 要重训；标签构造有成本</text>
+    <text x="50" y="474" font-size="12.5" fill="#5F5E5A" text-anchor="start" font-weight="normal">训练过的模型照样可以读运行时 schema</text>
+  <rect x="615" y="366" width="555" height="128" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="1.2"/>
+    <text x="635" y="394" font-size="16" fill="#3C3489" text-anchor="start" font-weight="bold">路线 B · 运行时契约</text>
+    <text x="635" y="420" font-size="12.5" fill="#2C2C2A" text-anchor="start" font-weight="normal">更优条件：工具常变、跨团队跨宿主、需运行时发现</text>
+    <text x="635" y="444" font-size="12.5" fill="#2C2C2A" text-anchor="start" font-weight="normal">代价：多一层协议与校验；工具描述本身要可信</text>
+    <text x="635" y="474" font-size="12.5" fill="#5F5E5A" text-anchor="start" font-weight="normal">REST / Function Calling / MCP 可逐层叠加使用</text>
+  <rect x="548" y="336" width="104" height="26" rx="6" fill="#E8F5EF" stroke="#1D9E75" stroke-width="1"/>
+    <text x="600" y="354" font-size="13" fill="#04342C" text-anchor="middle" font-weight="bold">可并存</text>
+    <text x="600" y="530" font-size="13" fill="#2C2C2A" text-anchor="middle" font-weight="normal">四个方案各改一个变量，适用条件各不相同，可择一、可并存</text>
+  </g>
+</svg>

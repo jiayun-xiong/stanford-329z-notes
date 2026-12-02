@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 640" width="1200" height="640">
+  <rect width="100%" height="100%" fill="#FFFFFF"/>
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#888780"/>
+    </marker>
+  </defs>
+  <g font-family="PingFang SC, sans-serif">
+  <rect x="30" y="86" width="1140" height="52" rx="8" fill="#EEEDFE" stroke="#534AB7" stroke-width="1.2"/>
+  <rect x="30" y="290" width="555" height="300" rx="8" fill="#FBFAF7" stroke="#D6D3CD" stroke-width="1.2"/>
+  <rect x="615" y="290" width="555" height="300" rx="8" fill="#FBFAF7" stroke="#D6D3CD" stroke-width="1.2"/>
+  <rect x="30" y="290" width="555" height="40" rx="8" fill="#E6F1FB" stroke="none" stroke-width="0"/>
+  <rect x="615" y="290" width="555" height="40" rx="8" fill="#EEEDFE" stroke="none" stroke-width="0"/>
+  <rect x="30" y="154" width="555" height="98" rx="8" fill="#F7FBF9" stroke="#1D9E75" stroke-width="1.2"/>
+  <rect x="615" y="154" width="555" height="98" rx="8" fill="#FBFAF7" stroke="#D6D3CD" stroke-width="1.2"/>
+    <text x="34" y="42" font-size="24" fill="#2C2C2A" text-anchor="start" font-weight="bold">同一个天气查询，两种请求写法</text>
+    <text x="34" y="68" font-size="13" fill="#5F5E5A" text-anchor="start" font-weight="normal">服务没变、问题没变，只换「参数契约是否机器可读且由宿主校验」。</text>
+    <text x="54" y="119" font-size="17" fill="#3C3489" text-anchor="start" font-weight="bold">客户问：Stanford 现在天气怎么样？</text>
+    <text x="1146" y="119" font-size="12.5" fill="#534AB7" text-anchor="end" font-weight="normal">同一份服务：必填 city，返回 temp_f</text>
+    <text x="50" y="180" font-size="13" fill="#04342C" text-anchor="start" font-weight="bold">服务端真实契约（两栏共用）</text>
+    <text x="50" y="208" font-size="13" fill="#2C2C2A" text-anchor="start" font-weight="normal">GET /v1/current?city=Stanford</text>
+    <text x="50" y="234" font-size="13" fill="#2C2C2A" text-anchor="start" font-weight="normal">→ 200 {"temp_f": 74, "conditions": "sunny"}</text>
+    <text x="635" y="180" font-size="13" fill="#5F5E5A" text-anchor="start" font-weight="bold">工具说明书（只有右栏拿得到）</text>
+    <text x="635" y="208" font-size="13" fill="#2C2C2A" text-anchor="start" font-weight="normal">get_weather: city (string, required)</text>
+    <text x="635" y="234" font-size="12.5" fill="#5F5E5A" text-anchor="start" font-weight="normal">模型只填参数名和值，不拼 URL</text>
+    <text x="307" y="316" font-size="16" fill="#0C447C" text-anchor="middle" font-weight="bold">REST：模型手写请求</text>
+    <text x="892" y="316" font-size="16" fill="#3C3489" text-anchor="middle" font-weight="bold">Function Calling：按 schema 填</text>
+    <text x="54" y="356" font-size="12.5" fill="#5F5E5A" text-anchor="start" font-weight="normal">文档是给人看的，模型得猜 URL、参数名与响应形状</text>
+  <rect x="54" y="372" width="507" height="38" rx="6" fill="#FFFFFF" stroke="#D6D3CD" stroke-width="1"/>
+    <text x="68" y="397" font-size="13" fill="#2C2C2A" text-anchor="start" font-weight="normal">GET /v1/current?citi=Stanford</text>
+    <text x="547" y="397" font-size="12.5" fill="#A32D2D" text-anchor="end" font-weight="normal">参数名拼错</text>
+  <rect x="54" y="418" width="507" height="38" rx="6" fill="#FDECEC" stroke="#A32D2D" stroke-width="1.2"/>
+    <text x="68" y="443" font-size="13" fill="#A32D2D" text-anchor="start" font-weight="normal">400 Bad Request</text>
+    <text x="547" y="443" font-size="12.5" fill="#888780" text-anchor="end" font-weight="normal">没有校验层</text>
+    <text x="54" y="482" font-size="12.5" fill="#5F5E5A" text-anchor="start" font-weight="normal">下游拿到什么</text>
+  <rect x="54" y="490" width="240" height="34" rx="6" fill="#FDECEC" stroke="#A32D2D" stroke-width="1.2"/>
+    <text x="174" y="512" font-size="12.5" fill="#A32D2D" text-anchor="middle" font-weight="normal">温度数据：无</text>
+  <rect x="302" y="490" width="259" height="34" rx="6" fill="#FFFFFF" stroke="#D6D3CD" stroke-width="1"/>
+    <text x="431" y="512" font-size="12.5" fill="#5F5E5A" text-anchor="middle" font-weight="normal">只能回「查不到」或再猜</text>
+    <text x="54" y="550" font-size="13" fill="#A32D2D" text-anchor="start" font-weight="bold">一次拼写错误就让整轮调用白跑</text>
+    <text x="54" y="574" font-size="12" fill="#5F5E5A" text-anchor="start" font-weight="normal">不是模型不会写 URL：没有任何机器可读契约可校验</text>
+    <text x="639" y="356" font-size="12.5" fill="#5F5E5A" text-anchor="start" font-weight="normal">schema 声明必填与类型；宿主校验后才派发</text>
+  <rect x="639" y="372" width="507" height="38" rx="6" fill="#FFFFFF" stroke="#D6D3CD" stroke-width="1"/>
+    <text x="653" y="397" font-size="12" fill="#2C2C2A" text-anchor="start" font-weight="normal">{"name":"get_weather","arguments":{"city":"Stanford"}}</text>
+    <text x="1132" y="397" font-size="12.5" fill="#888780" text-anchor="end" font-weight="normal">模型输出</text>
+  <rect x="639" y="418" width="507" height="38" rx="6" fill="#E8F5EF" stroke="#1D9E75" stroke-width="1.2"/>
+    <text x="653" y="443" font-size="13" fill="#04342C" text-anchor="start" font-weight="normal">Validate ✓ → Dispatch → 74°F</text>
+    <text x="1132" y="443" font-size="12.5" fill="#1D9E75" text-anchor="end" font-weight="normal">宿主执行</text>
+    <text x="639" y="482" font-size="12.5" fill="#5F5E5A" text-anchor="start" font-weight="normal">下游拿到什么</text>
+  <rect x="639" y="490" width="240" height="34" rx="6" fill="#E8F5EF" stroke="#1D9E75" stroke-width="1.2"/>
+    <text x="759" y="512" font-size="12.5" fill="#04342C" text-anchor="middle" font-weight="normal">温度：74°F · sunny</text>
+  <rect x="887" y="490" width="259" height="34" rx="6" fill="#FFFFFF" stroke="#D6D3CD" stroke-width="1"/>
+    <text x="1016" y="512" font-size="12.5" fill="#5F5E5A" text-anchor="middle" font-weight="normal">结果回填给模型</text>
+    <text x="639" y="550" font-size="13" fill="#04342C" text-anchor="start" font-weight="bold">校验拦下不合规输出，合法调用才打到服务</text>
+    <text x="639" y="574" font-size="12" fill="#5F5E5A" text-anchor="start" font-weight="normal">代价：工具定义与宿主代码绑死，换客户端要重接</text>
+    <text x="600" y="620" font-size="13" fill="#2C2C2A" text-anchor="middle" font-weight="normal">判断从「猜接口」变成「按契约填表」</text>
+  </g>
+</svg>
